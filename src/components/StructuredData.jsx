@@ -22,7 +22,7 @@ function StructuredData() {
     address: {
       "@type": "PostalAddress",
       streetAddress:
-        "11A3, Avenue Golf, Anciennes Galeries Présidentielles",
+        "Boulevard du 30 Juin, Anciennes Galeries Présidentielles, B1-29",
       addressLocality: "Gombe",
       addressRegion: "Kinshasa",
       addressCountry: "CD",

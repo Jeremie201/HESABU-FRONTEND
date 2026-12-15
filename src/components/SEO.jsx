@@ -56,7 +56,7 @@ export default function SEO({
       "@type": "PostalAddress",
 
       streetAddress:
-        "Boulevard du 30 Juin, Anciennes Galeries Présidentielles, 11A3, Gombe",
+        "Boulevard du 30 Juin, Anciennes Galeries Présidentielles, B1-29, Gombe",
 
       addressLocality: "Kinshasa",
 

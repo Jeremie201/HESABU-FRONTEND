@@ -1,0 +1,9 @@
+const christmasOfferStart = new Date("2026-12-15T00:00:00+01:00");
+const christmasOfferEnd = new Date("2027-01-01T00:00:00+01:00");
+
+export const christmasOfferId = "noel-2026";
+export const christmasQuoteUrl = `/devis?offre=${christmasOfferId}`;
+
+export function isChristmasOfferActive(now = new Date()) {
+  return now >= christmasOfferStart && now < christmasOfferEnd;
+}
