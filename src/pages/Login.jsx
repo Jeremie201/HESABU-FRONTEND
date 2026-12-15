@@ -46,7 +46,7 @@ function Login() {
         >
           <div className="text-center mb-8">
 
-            <span className="text-hesabu uppercase font-bold tracking-[4px]">
+            <span className="section-kicker text-hesabu uppercase">
               HESABU SARLU
             </span>
 
@@ -57,7 +57,7 @@ function Login() {
               Connexion
             </h1>
 
-            <p className="text-gray-700">
+            <p className="section-description text-gray-800">
               Accédez à votre espace sécurisé HESABU.
             </p>
 

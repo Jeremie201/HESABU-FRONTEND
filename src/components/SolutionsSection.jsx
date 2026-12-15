@@ -44,7 +44,7 @@ function SolutionsSection() {
             adaptées à chaque activité
           </h2>
 
-          <p className="text-xl text-gray-700 max-w-4xl mx-auto leading-8">
+          <p className="section-description mx-auto max-w-[64ch] text-gray-800">
             Protégez votre voiture, suivez vos livraisons ou pilotez toute votre flotte
             avec les fonctions dont vous avez besoin.
           </p>
@@ -253,7 +253,7 @@ function SolutionsSection() {
               Fonctionnalités clés de nos solutions GPS
             </h2>
 
-            <p className="text-xl text-gray-700 max-w-4xl mx-auto leading-8">
+            <p className="section-description mx-auto max-w-[64ch] text-gray-800">
               Suivez vos véhicules, repérez les variations de carburant et retrouvez
               les informations utiles pour réagir en cas d’incident.
             </p>

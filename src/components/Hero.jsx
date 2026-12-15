@@ -9,7 +9,7 @@ export default function Hero({ followsChristmasOffer }) {
     <section className="bg-hesabu-gradient text-white" aria-labelledby="home-hero-title">
       <div className="mx-auto grid max-w-7xl items-center gap-8 px-6 py-14 sm:py-18 md:px-8 lg:grid-cols-2 lg:gap-14">
         <div>
-          <p className="mb-3 text-sm font-bold tracking-wider uppercase">
+          <p className="section-kicker mb-3 uppercase">
             GPS et télématique en RDC
           </p>
           <Heading
@@ -18,7 +18,7 @@ export default function Hero({ followsChristmasOffer }) {
           >
             Géolocalisez vos véhicules et pilotez votre flotte
           </Heading>
-          <p className="mt-4 max-w-xl text-base/7 sm:text-lg/8">
+          <p className="section-description mt-4 max-w-xl">
             Suivez vos trajets, recevez vos alertes et consultez les données de
             carburant ou la vidéo des véhicules équipés depuis votre téléphone
             ou votre ordinateur.

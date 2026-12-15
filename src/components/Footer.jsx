@@ -3,331 +3,114 @@ import { LuGlobe, LuMail, LuMapPin, LuPhone } from "react-icons/lu";
 
 import BrandLogo from "./BrandLogo";
 
+const navigation = [
+  { to: "/", label: "Accueil" },
+  { to: "/services", label: "Services" },
+  { to: "/solutions", label: "Solutions" },
+  { to: "/ressources", label: "Ressources" },
+  { to: "/about", label: "À propos" },
+  { to: "/contact", label: "Contact" },
+  { to: "/devis", label: "Demander un devis" },
+];
+
+const linkClass =
+  "inline-flex min-h-11 max-w-full items-center gap-2.5 rounded-sm py-2 text-white/90 underline-offset-4 hover:text-white hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white md:min-h-9 pointer-coarse:min-h-11";
+
 function Footer() {
   return (
-    <footer className="bg-hesabu-gradient text-white">
-
-      <div className="max-w-7xl mx-auto px-6 md:px-8 py-16">
-
-        <div
-          className="
-            grid
-            grid-cols-1
-            sm:grid-cols-2
-            lg:grid-cols-4
-            gap-12
-          "
-        >
-
-          {/* ENTREPRISE */}
-
-          <div>
-
+    <footer className="bg-hesabu-footer text-white">
+      <div className="relative z-40 mx-auto max-w-7xl px-6 py-12 sm:py-16 md:px-8">
+        <div className="grid gap-x-6 gap-y-9 min-[375px]:grid-cols-2 md:gap-x-8 lg:grid-cols-4">
+          <div className="min-w-0 min-[375px]:col-span-2 md:col-span-1">
             <BrandLogo className="mb-4 bg-white focus-visible:outline-white" />
-
-            <p className="text-white leading-7">
+            <p className="max-w-sm leading-7 text-white/90">
               HESABU SARLU accompagne entreprises, institutions et particuliers
               à Kinshasa et en RDC avec des solutions GPS, IoT et télématiques.
             </p>
-
           </div>
 
-          {/* LIENS RAPIDES */}
-
-          <nav aria-label="Navigation du pied de page">
-
-            <h3 className="text-xl font-bold mb-5 text-white">
-              Navigation
-            </h3>
-
-            <ul className="space-y-3 text-white">
-
-              <li>
-                <Link
-                  to="/"
-                  className="
-                    hover:underline
-                    transition
-                    focus:outline-none
-                    focus:ring-2
-                    focus:ring-white
-                    rounded
-                  "
-                >
-                  Accueil
-                </Link>
-              </li>
-
-              <li>
-                <Link
-                  to="/services"
-                  className="
-                    hover:underline
-                    transition
-                    focus:outline-none
-                    focus:ring-2
-                    focus:ring-white
-                    rounded
-                  "
-                >
-                  Services
-                </Link>
-              </li>
-
-              <li>
-                <Link
-                  to="/solutions"
-                  className="
-                    hover:underline
-                    transition
-                    focus:outline-none
-                    focus:ring-2
-                    focus:ring-white
-                    rounded
-                  "
-                >
-                  Solutions
-                </Link>
-              </li>
-
-              <li>
-                <Link
-                  to="/ressources"
-                  className="
-                    hover:underline
-                    transition
-                    focus:outline-none
-                    focus:ring-2
-                    focus:ring-white
-                    rounded
-                  "
-                >
-                  Ressources
-                </Link>
-              </li>
-
-              <li>
-                <Link
-                  to="/about"
-                  className="
-                    hover:underline
-                    transition
-                    focus:outline-none
-                    focus:ring-2
-                    focus:ring-white
-                    rounded
-                  "
-                >
-                  À propos
-                </Link>
-              </li>
-
-              <li>
-                <Link
-                  to="/contact"
-                  className="
-                    hover:underline
-                    transition
-                    focus:outline-none
-                    focus:ring-2
-                    focus:ring-white
-                    rounded
-                  "
-                >
-                  Contact
-                </Link>
-              </li>
-
-              <li>
-                <Link
-                  to="/devis"
-                  className="
-                    hover:underline
-                    transition
-                    focus:outline-none
-                    focus:ring-2
-                    focus:ring-white
-                    rounded
-                  "
-                >
-                  Demander un devis
-                </Link>
-              </li>
-
+          <nav aria-label="Navigation du pied de page" className="min-w-0">
+            <h3 className="mb-2 text-lg font-bold sm:text-xl">Navigation</h3>
+            <ul>
+              {navigation.map(({ to, label }) => (
+                <li key={to}>
+                  <Link className={linkClass} to={to}>{label}</Link>
+                </li>
+              ))}
             </ul>
-
           </nav>
 
-          {/* SERVICES */}
-
-          <div>
-
-            <h3 className="text-xl font-bold mb-5 text-white">
-              Nos services
-            </h3>
-
-            <ul className="space-y-3 text-white">
-
+          <div className="min-w-0">
+            <h3 className="mb-3 text-lg font-bold sm:text-xl">Nos services</h3>
+            <ul className="space-y-2.5 leading-6 text-white/90">
+              <li>Géolocalisation GPS</li>
+              <li>Gestion de flotte</li>
+              <li>Sécurité antivol</li>
+              <li>Vidéosurveillance embarquée</li>
               <li>
-                Géolocalisation GPS
+                <Link
+                  className={`${linkClass} underline`}
+                  to="/services#suivi-carburant"
+                >
+                  Suivi du carburant
+                </Link>
               </li>
-
-              <li>
-                Gestion de flotte
-              </li>
-
-              <li>
-                Sécurité antivol
-              </li>
-
-              <li>
-                Vidéosurveillance embarquée
-              </li>
-
-              <li>
-                Suivi du carburant
-              </li>
-
-              <li>
-                Rapports et télématique
-              </li>
-
-              <li>
-                Maintenance et assistance
-              </li>
-
+              <li>Rapports et télématique</li>
+              <li>Maintenance et assistance</li>
             </ul>
-
           </div>
 
-          {/* CONTACT */}
-
-          <div>
-
-            <h3 className="text-xl font-bold mb-5 text-white">
-              Contact
-            </h3>
-
-            <address className="not-italic space-y-3 text-white">
-
-              <p className="flex items-start gap-2.5">
-                <LuMapPin aria-hidden="true" className="mt-1 size-4 shrink-0 text-white" />
-                Boulevard du 30 Juin,
-                Anciennes Galeries Présidentielles,
+          <div className="min-w-0 min-[375px]:col-span-2 md:col-span-1">
+            <h3 className="mb-3 text-lg font-bold sm:text-xl">Contact</h3>
+            <address className="not-italic">
+              <p className="mb-1 flex items-start gap-2.5 leading-6 text-white/90">
+                <LuMapPin aria-hidden="true" className="mt-1 size-4 shrink-0" />
+                Boulevard du 30 Juin, Anciennes Galeries Présidentielles,
                 06B1-29, Kinshasa Gombe
               </p>
-
-              <p className="flex items-center gap-2.5">
-                <LuPhone aria-hidden="true" className="size-4 shrink-0 text-white" />
-
-                <a
-                  href="tel:+243839573532"
-                  className="
-                    hover:underline
-                    focus:outline-none
-                    focus:ring-2
-                    focus:ring-white
-                    rounded
-                  "
-                >
-                  +243 839 573 532
-                </a>
-              </p>
-
-              <p className="flex items-center gap-2.5">
-                <LuMail aria-hidden="true" className="size-4 shrink-0 text-white" />
-
-                <a
-                  href="mailto:iot@hesaburdc.com"
-                  className="
-                    hover:underline
-                    focus:outline-none
-                    focus:ring-2
-                    focus:ring-white
-                    rounded
-                    break-all
-                  "
-                >
-                  iot@hesaburdc.com
-                </a>
-              </p>
-
-              <p className="flex items-center gap-2.5">
-                <LuGlobe aria-hidden="true" className="size-4 shrink-0 text-white" />
-
-                <a
-                  href="https://hesabudrc.com/"
-                  className="
-                    hover:underline
-                    focus:outline-none
-                    focus:ring-2
-                    focus:ring-white
-                    rounded
-                  "
-                >
-                  hesabudrc.com
-                </a>
-              </p>
-
+              <ul>
+                <li>
+                  <a href="tel:+243839573532" className={linkClass}>
+                    <LuPhone aria-hidden="true" className="size-4 shrink-0" />
+                    <span>+243 839 573 532</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="mailto:iot@hesaburdc.com" className={linkClass}>
+                    <LuMail aria-hidden="true" className="size-4 shrink-0" />
+                    <span className="break-all">iot@hesaburdc.com</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://hesabudrc.com/" className={linkClass}>
+                    <LuGlobe aria-hidden="true" className="size-4 shrink-0" />
+                    <span>hesabudrc.com</span>
+                  </a>
+                </li>
+              </ul>
             </address>
-
           </div>
-
         </div>
 
-        {/* INFOS LEGALES */}
-
-        <div className="border-t border-white/30 mt-12 pt-8">
-
-          <div
-            className="
-              grid
-              grid-cols-1
-              md:grid-cols-3
-              gap-6
-              text-center
-              text-white
-            "
-          >
-
-            <div>
-              <span className="font-semibold text-white">
-                RCCM :
-              </span>
-              <br />
-              CD/KNG/RCCM/22-B-01985
-            </div>
-
-            <div>
-              <span className="font-semibold text-white">
-                IDNAT :
-              </span>
-              <br />
-              01-A0101-N17482K
-            </div>
-
-            <div>
-              <span className="font-semibold text-white">
-                NIF :
-              </span>
-              <br />
-              A2300456X
-            </div>
-
+        <dl className="mt-10 grid gap-5 border-t border-white/25 pt-7 text-center sm:grid-cols-3">
+          <div>
+            <dt className="font-semibold">RCCM :</dt>
+            <dd className="mt-1 break-words text-white/90">CD/KNG/RCCM/22-B-01985</dd>
           </div>
+          <div>
+            <dt className="font-semibold">IDNAT :</dt>
+            <dd className="mt-1 break-words text-white/90">01-A0101-N17482K</dd>
+          </div>
+          <div>
+            <dt className="font-semibold">NIF :</dt>
+            <dd className="mt-1 break-words text-white/90">A2300456X</dd>
+          </div>
+        </dl>
 
-        </div>
-
-        {/* COPYRIGHT */}
-
-        <div className="border-t border-white/30 mt-8 pt-6 text-center text-white">
-
+        <p className="mt-7 border-t border-white/25 pt-6 text-center text-white/90">
           © {new Date().getFullYear()} HESABU SARLU — Tous droits réservés.
-
-        </div>
-
+        </p>
       </div>
-
     </footer>
   );
 }

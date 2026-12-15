@@ -22,13 +22,7 @@ function Client() {
         >
           <div className="mx-auto max-w-4xl px-6">
 
-            <span
-              className="
-                uppercase
-                font-bold
-                tracking-[4px]
-              "
-            >
+            <span className="section-kicker uppercase">
               HESABU SARLU
             </span>
 
@@ -45,21 +39,12 @@ function Client() {
               Espace Client
             </h1>
 
-            <p
-              className="
-                text-lg
-                md:text-xl
-                max-w-3xl
-                mx-auto
-                mb-4
-                leading-8
-              "
-            >
+            <p className="section-description mx-auto mb-4 max-w-[64ch]">
               Retrouvez vos véhicules sur la carte, consultez les trajets
               et accédez à vos rapports de flotte en un seul endroit.
             </p>
 
-            <p className="mx-auto mb-8 max-w-3xl text-base/7">
+            <p className="section-description mx-auto mb-8 max-w-[64ch]">
               Si la vidéosurveillance embarquée est activée sur votre compte,
               vous pouvez consulter la vidéo en direct des véhicules équipés.
             </p>

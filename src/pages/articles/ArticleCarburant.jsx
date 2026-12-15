@@ -80,7 +80,7 @@ function ArticleCarburant() {
         >
           <div className="max-w-5xl mx-auto px-6 text-center">
 
-            <span className="uppercase tracking-[4px] text-white font-semibold">
+            <span className="section-kicker uppercase text-white">
               Guide Carburant • HESABU
             </span>
 
@@ -102,7 +102,7 @@ function ArticleCarburant() {
               GPS et Sonde Carburant
             </h1>
 
-            <p className="text-lg md:text-xl text-white mt-8 leading-8 max-w-4xl mx-auto">
+            <p className="section-description mx-auto mt-8 max-w-[64ch] text-white">
               Découvrez comment les solutions GPS et de suivi du carburant
               peuvent aider les entreprises à mieux comprendre leur
               consommation, détecter certaines anomalies et améliorer

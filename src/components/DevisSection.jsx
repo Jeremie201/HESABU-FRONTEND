@@ -175,7 +175,7 @@ function DevisSection() {
               Offre valable jusqu’au {christmasOfferLastDay}
             </p>
           ) : (
-            <span className="uppercase font-bold tracking-[4px]">
+            <span className="section-kicker uppercase">
               HESABU SARLU
             </span>
           )}
@@ -199,7 +199,7 @@ function DevisSection() {
 
           <p
             id={showServiceFirst ? "devis-description" : undefined}
-            className={`mx-auto ${showServiceFirst ? "max-w-lg text-base/7 sm:text-lg/8" : "max-w-3xl text-lg/8 md:text-xl/8"}`}
+            className={`section-description mx-auto ${showServiceFirst ? "max-w-lg" : "max-w-[64ch]"}`}
           >
             {isChristmasQuote
               ? "Choisissez votre équipement et indiquez combien de véhicules vous souhaitez équiper pour recevoir votre devis de Noël."

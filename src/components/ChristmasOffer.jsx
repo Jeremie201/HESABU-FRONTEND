@@ -44,7 +44,7 @@ export default function ChristmasOffer() {
       <section className="overflow-hidden bg-hesabu-gradient text-white" aria-labelledby="christmas-offer-title">
         <div className="christmas-hero__inner mx-auto grid max-w-7xl items-center gap-7 px-6 py-9 sm:py-14 md:px-8 lg:gap-10 lg:py-18">
           <div className="relative z-2 min-w-0">
-            <p className="mb-5 inline-flex items-center gap-2.5 text-sm font-semibold tracking-wide">
+            <p className="section-kicker mb-5 inline-flex items-center gap-2.5 tracking-normal">
               <LuGift aria-hidden="true" className="size-5 shrink-0" />
               Offres de Noël sur tous nos équipements
             </p>
@@ -53,7 +53,7 @@ export default function ChristmasOffer() {
               Roulez l’esprit <em>tranquille.</em>
             </h1>
 
-            <p className="mt-5 max-w-[28rem] text-base/7 text-white sm:text-lg/8">
+            <p className="section-description mt-5 max-w-[49ch] text-white">
               Suivez vos véhicules en temps réel et recevez des alertes où que vous soyez.
               Profitez des offres de Noël pour équiper votre voiture ou votre flotte.
             </p>
@@ -76,12 +76,12 @@ export default function ChristmasOffer() {
             </div>
           </div>
 
-          <div className="media-frame aspect-[35/17] min-w-0 overflow-visible">
+          <div className="media-frame aspect-[3/2] w-full min-w-0 max-w-2xl justify-self-center overflow-visible">
             <img
               src={christmasPhoto}
               alt=""
               width="1400"
-              height="680"
+              height="933"
               fetchPriority="high"
               decoding="async"
               className="christmas-hero__vehicle size-full object-contain"
@@ -103,7 +103,7 @@ export default function ChristmasOffer() {
           >
             Équipez vos véhicules selon vos besoins
           </h2>
-          <p className="mt-2 text-base text-gray-700">
+          <p className="section-description mt-2 text-gray-800">
             Sélectionnez un équipement pour préparer votre devis.
           </p>
 

@@ -10,7 +10,7 @@ export default function QuoteSection({ headingId, children }) {
         <h2 id={headingId} className="text-3xl font-bold md:text-5xl">
           {children}
         </h2>
-        <p className="mx-auto mt-5 max-w-2xl text-lg/8">
+        <p className="section-description mx-auto mt-5 max-w-[62ch]">
           Présentez-nous vos véhicules et les équipements qui vous intéressent.
           Notre équipe vous prépare un devis adapté à votre activité.
         </p>

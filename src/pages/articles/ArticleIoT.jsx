@@ -80,7 +80,7 @@ function ArticleIoT() {
         >
           <div className="max-w-5xl mx-auto px-6 text-center">
 
-            <span className="uppercase tracking-[4px] text-white font-semibold">
+            <span className="section-kicker uppercase text-white">
               Guide IoT & Télématique • HESABU
             </span>
 
@@ -102,7 +102,7 @@ function ArticleIoT() {
               des véhicules connectés
             </h1>
 
-            <p className="text-lg md:text-xl text-white mt-8 leading-8 max-w-4xl mx-auto">
+            <p className="section-description mx-auto mt-8 max-w-[64ch] text-white">
               Découvrez comment l’Internet des Objets, le GPS et la
               télématique peuvent aider les entreprises à connecter
               leurs véhicules, centraliser leurs données et mieux

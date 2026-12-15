@@ -29,7 +29,7 @@ function ServicesSection() {
         {/* TITRE */}
         <div className="text-center mb-16">
 
-          <span className="text-hesabu font-bold uppercase tracking-[4px]">
+          <span className="section-kicker text-hesabu uppercase">
             Nos expertises
           </span>
 
@@ -48,16 +48,7 @@ function ServicesSection() {
             Services GPS et Gestion de Flotte à Kinshasa et en RDC
           </h2>
 
-          <p
-            className="
-              text-lg
-              md:text-xl
-              text-gray-800
-              max-w-4xl
-              mx-auto
-              leading-8
-            "
-          >
+          <p className="section-description mx-auto max-w-[64ch] text-gray-800">
             Choisissez les services et équipements qui vous aident à localiser vos véhicules,
             à renforcer leur sécurité et à simplifier le suivi au quotidien.
           </p>
@@ -68,6 +59,10 @@ function ServicesSection() {
           <ServiceFeatureCard icon="📍" title="Géolocalisation GPS des véhicules">
             Localisez vos véhicules en temps réel et retrouvez l’historique de leurs
             trajets depuis une même interface.
+          </ServiceFeatureCard>
+          <ServiceFeatureCard id="suivi-carburant" icon="⛽" title="Suivi et contrôle du carburant">
+            Surveillez les niveaux et la consommation de vos véhicules équipés.
+            Repérez les variations inhabituelles pour mieux maîtriser vos dépenses.
           </ServiceFeatureCard>
           <ServiceFeatureCard icon="🔒" title="Sécurité anti-vol et protection automobile">
             Réagissez plus vite à un mouvement inhabituel grâce à la localisation,

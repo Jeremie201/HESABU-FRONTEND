@@ -18,7 +18,7 @@ function Dashboard() {
         <div className="max-w-7xl mx-auto">
 
           <div className="mb-10 text-white">
-            <span className="uppercase font-bold tracking-[4px]">
+            <span className="section-kicker uppercase">
               HESABU SARLU
             </span>
 
@@ -29,7 +29,7 @@ function Dashboard() {
               Dashboard Administrateur
             </h1>
 
-            <p className="mt-3">
+            <p className="section-description mt-3">
               Vue d’ensemble des demandes et utilisateurs.
             </p>
           </div>

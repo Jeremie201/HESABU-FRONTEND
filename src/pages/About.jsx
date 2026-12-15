@@ -29,7 +29,7 @@ function About() {
           aria-labelledby="about-title"
         >
           <div className="max-w-7xl mx-auto px-6 md:px-8 text-center">
-            <span className="uppercase tracking-[4px] font-semibold text-white">
+            <span className="section-kicker uppercase text-white">
               À propos de HESABU
             </span>
 
@@ -52,17 +52,7 @@ function About() {
               à Kinshasa et en RDC
             </h1>
 
-            <p
-              className="
-                text-lg
-                md:text-xl
-                max-w-4xl
-                mx-auto
-                leading-7
-                md:leading-8
-                px-2
-              "
-            >
+            <p className="section-description mx-auto max-w-[64ch] text-white">
               Depuis Kinshasa, notre équipe vous aide à choisir et à installer
               les équipements adaptés à vos véhicules. Nous vous accompagnons
               dans leur prise en main, du suivi GPS à la vidéo embarquée.

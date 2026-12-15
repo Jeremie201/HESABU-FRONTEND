@@ -10,6 +10,29 @@
   background-image: linear-gradient(to right, var(--color-hesabu), var(--color-hesabu-noir));
 }
 
+@utility bg-hesabu-footer {
+  background-color: var(--color-hesabu-noir);
+  background-image: linear-gradient(
+    to right,
+    color-mix(in srgb, var(--color-hesabu) 15%, var(--color-hesabu-noir)),
+    var(--color-hesabu-noir) 58%
+  );
+}
+
+@utility section-description {
+  font-size: clamp(1.0625rem, 1rem + 0.34vw, 1.25rem);
+  font-weight: 500;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+@utility section-kicker {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  line-height: 1.5;
+}
+
 body {
   margin: 0;
 }
