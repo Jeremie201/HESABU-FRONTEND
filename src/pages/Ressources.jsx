@@ -306,7 +306,7 @@ function Ressources() {
         {/* CATÉGORIES */}
 
         <section
-          className="py-24 bg-gray-50"
+          className="py-24 bg-hesabu-map"
           aria-labelledby="categories-title"
         >
           <div className="max-w-7xl mx-auto px-6 md:px-8">
@@ -384,7 +384,7 @@ function Ressources() {
         {/* ARTICLES */}
 
         <section
-          className="py-24 bg-white"
+          className="py-24 bg-hesabu-map"
           aria-labelledby="articles-title"
         >
           <div className="max-w-7xl mx-auto px-6 md:px-8">
@@ -435,7 +435,7 @@ function Ressources() {
         {/* BLOC SEO */}
 
         <section
-          className="py-20 bg-gray-50"
+          className="py-20 bg-hesabu-map"
           aria-labelledby="ressources-seo-title"
         >
 

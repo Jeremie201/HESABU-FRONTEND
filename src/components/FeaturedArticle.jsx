@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 function FeaturedArticle({ article }) {
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 bg-hesabu-map">
 
       <div className="max-w-7xl mx-auto px-6">
 

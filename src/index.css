@@ -19,6 +19,16 @@
   );
 }
 
+@utility bg-hesabu-map {
+  background-color: white;
+  background-image:
+    linear-gradient(to bottom, rgb(255 255 255 / 94%), rgb(255 255 255 / 80%) 55%, rgb(255 255 255 / 70%)),
+    url("./assets/map-bg.webp");
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-size: 100% 100%, var(--hesabu-map-size, max(100%, 64rem) auto);
+}
+
 @utility section-description {
   font-size: clamp(1.0625rem, 1rem + 0.34vw, 1.25rem);
   font-weight: 500;
