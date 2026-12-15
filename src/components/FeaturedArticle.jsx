@@ -12,7 +12,7 @@ function FeaturedArticle({ article }) {
           lg:grid-cols-2
           gap-12
           items-center
-          bg-hesabu
+          bg-hesabu-gradient
           rounded-3xl
           overflow-hidden
           shadow-2xl

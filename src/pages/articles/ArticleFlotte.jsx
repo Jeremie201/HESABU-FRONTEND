@@ -71,7 +71,7 @@ function ArticleFlotte() {
 
         <section
           className="
-            bg-hesabu
+            bg-hesabu-gradient
             text-white
             py-20
             md:py-24
@@ -497,7 +497,7 @@ function ArticleFlotte() {
             {/* CTA */}
             {/* ================================= */}
 
-            <div className="bg-hesabu rounded-3xl p-8 md:p-10 text-center text-white">
+            <div className="bg-hesabu-gradient rounded-3xl p-8 md:p-10 text-center text-white">
 
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
                 Besoin d’améliorer la gestion de votre flotte ?

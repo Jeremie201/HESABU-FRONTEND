@@ -5,7 +5,7 @@ import BrandLogo from "./BrandLogo";
 
 function Footer() {
   return (
-    <footer className="bg-gray-950 text-white">
+    <footer className="bg-hesabu-gradient text-white">
 
       <div className="max-w-7xl mx-auto px-6 md:px-8 py-16">
 
@@ -23,9 +23,9 @@ function Footer() {
 
           <div>
 
-            <BrandLogo className="mb-4 bg-white" />
+            <BrandLogo className="mb-4 bg-white focus-visible:outline-white" />
 
-            <p className="text-gray-300 leading-7">
+            <p className="text-white leading-7">
               HESABU SARLU accompagne entreprises, institutions et particuliers
               à Kinshasa et en RDC avec des solutions GPS, IoT et télématiques.
             </p>
@@ -40,17 +40,17 @@ function Footer() {
               Navigation
             </h3>
 
-            <ul className="space-y-3 text-gray-300">
+            <ul className="space-y-3 text-white">
 
               <li>
                 <Link
                   to="/"
                   className="
-                    hover:text-white
+                    hover:underline
                     transition
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-hesabu
+                    focus:ring-white
                     rounded
                   "
                 >
@@ -62,11 +62,11 @@ function Footer() {
                 <Link
                   to="/services"
                   className="
-                    hover:text-white
+                    hover:underline
                     transition
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-hesabu
+                    focus:ring-white
                     rounded
                   "
                 >
@@ -78,11 +78,11 @@ function Footer() {
                 <Link
                   to="/solutions"
                   className="
-                    hover:text-white
+                    hover:underline
                     transition
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-hesabu
+                    focus:ring-white
                     rounded
                   "
                 >
@@ -94,11 +94,11 @@ function Footer() {
                 <Link
                   to="/ressources"
                   className="
-                    hover:text-white
+                    hover:underline
                     transition
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-hesabu
+                    focus:ring-white
                     rounded
                   "
                 >
@@ -110,11 +110,11 @@ function Footer() {
                 <Link
                   to="/about"
                   className="
-                    hover:text-white
+                    hover:underline
                     transition
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-hesabu
+                    focus:ring-white
                     rounded
                   "
                 >
@@ -126,11 +126,11 @@ function Footer() {
                 <Link
                   to="/contact"
                   className="
-                    hover:text-white
+                    hover:underline
                     transition
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-hesabu
+                    focus:ring-white
                     rounded
                   "
                 >
@@ -142,11 +142,11 @@ function Footer() {
                 <Link
                   to="/devis"
                   className="
-                    hover:text-white
+                    hover:underline
                     transition
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-hesabu
+                    focus:ring-white
                     rounded
                   "
                 >
@@ -166,7 +166,7 @@ function Footer() {
               Nos services
             </h3>
 
-            <ul className="space-y-3 text-gray-300">
+            <ul className="space-y-3 text-white">
 
               <li>
                 Géolocalisation GPS
@@ -208,26 +208,25 @@ function Footer() {
               Contact
             </h3>
 
-            <address className="not-italic space-y-3 text-gray-300">
+            <address className="not-italic space-y-3 text-white">
 
               <p className="flex items-start gap-2.5">
-                <LuMapPin aria-hidden="true" className="mt-1 size-4 shrink-0 text-hesabu" />
+                <LuMapPin aria-hidden="true" className="mt-1 size-4 shrink-0 text-white" />
                 Boulevard du 30 Juin,
                 Anciennes Galeries Présidentielles,
                 06B1-29, Kinshasa Gombe
               </p>
 
               <p className="flex items-center gap-2.5">
-                <LuPhone aria-hidden="true" className="size-4 shrink-0 text-hesabu" />
+                <LuPhone aria-hidden="true" className="size-4 shrink-0 text-white" />
 
                 <a
                   href="tel:+243839573532"
                   className="
-                    hover:text-white
                     hover:underline
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-hesabu
+                    focus:ring-white
                     rounded
                   "
                 >
@@ -236,16 +235,15 @@ function Footer() {
               </p>
 
               <p className="flex items-center gap-2.5">
-                <LuMail aria-hidden="true" className="size-4 shrink-0 text-hesabu" />
+                <LuMail aria-hidden="true" className="size-4 shrink-0 text-white" />
 
                 <a
                   href="mailto:iot@hesaburdc.com"
                   className="
-                    hover:text-white
                     hover:underline
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-hesabu
+                    focus:ring-white
                     rounded
                     break-all
                   "
@@ -255,16 +253,15 @@ function Footer() {
               </p>
 
               <p className="flex items-center gap-2.5">
-                <LuGlobe aria-hidden="true" className="size-4 shrink-0 text-hesabu" />
+                <LuGlobe aria-hidden="true" className="size-4 shrink-0 text-white" />
 
                 <a
                   href="https://hesabudrc.com/"
                   className="
-                    hover:text-white
                     hover:underline
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-hesabu
+                    focus:ring-white
                     rounded
                   "
                 >
@@ -280,7 +277,7 @@ function Footer() {
 
         {/* INFOS LEGALES */}
 
-        <div className="border-t border-gray-800 mt-12 pt-8">
+        <div className="border-t border-white/30 mt-12 pt-8">
 
           <div
             className="
@@ -289,7 +286,7 @@ function Footer() {
               md:grid-cols-3
               gap-6
               text-center
-              text-gray-300
+              text-white
             "
           >
 
@@ -323,7 +320,7 @@ function Footer() {
 
         {/* COPYRIGHT */}
 
-        <div className="border-t border-gray-800 mt-8 pt-6 text-center text-gray-400">
+        <div className="border-t border-white/30 mt-8 pt-6 text-center text-white">
 
           © {new Date().getFullYear()} HESABU SARLU — Tous droits réservés.
 

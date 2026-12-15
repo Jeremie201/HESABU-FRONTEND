@@ -52,7 +52,7 @@ export default function Navbar() {
         <Link
           to={christmasQuoteUrl}
           onClick={closeMenu}
-          className="flex min-h-9 items-center justify-center gap-2 bg-hesabu px-3 py-2 text-center text-sm/5 text-white hover:underline focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-white"
+          className="flex min-h-9 items-center justify-center gap-2 bg-hesabu-gradient px-3 py-2 text-center text-sm/5 text-white hover:underline focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-white"
         >
           <LuGift aria-hidden="true" className="size-4 shrink-0" />
           <span>

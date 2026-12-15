@@ -17,63 +17,12 @@
   letter-spacing: -0.048em;
 }
 
-.christmas-snow {
-  position: absolute;
-  z-index: 1;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-}
-
-.christmas-snow__track {
-  position: absolute;
-  top: 0;
-  height: 100%;
-  animation: christmas-snowfall var(--flake-duration) linear var(--flake-delay) infinite;
-}
-
-.christmas-snow__flake {
-  position: absolute;
-  bottom: 0;
-  width: var(--flake-size);
-  height: var(--flake-size);
-  color: white;
-  opacity: var(--flake-opacity);
-  transform: rotate(var(--flake-rotation));
-}
-
-@keyframes christmas-snowfall {
-  from {
-    transform: translate3d(0, calc(-100% - 1.5rem), 0);
-  }
-
-  50% {
-    transform: translate3d(var(--flake-drift), -50%, 0);
-  }
-
-  to {
-    transform: translate3d(0, 1.5rem, 0);
-  }
-}
-
-@media (width < 40rem) {
-  .christmas-snow__track:nth-child(n + 24) {
-    display: none;
-  }
+.christmas-hero__vehicle {
+  filter: drop-shadow(0 0.9rem 1rem rgb(0 0 0 / 0.48));
 }
 
 @media (width >= 56rem) {
   .christmas-hero__inner {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .christmas-snow {
-    display: none;
-  }
-
-  .christmas-snow__track {
-    animation: none;
   }
 }

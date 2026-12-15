@@ -21,7 +21,7 @@ function About() {
         {/* Hero */}
         <section
           className="
-            bg-hesabu
+            bg-hesabu-gradient
             text-white
             py-16
             md:py-24
@@ -63,11 +63,9 @@ function About() {
                 px-2
               "
             >
-              HESABU SARLU accompagne les entreprises, institutions, ONG,
-              transporteurs et particuliers à Kinshasa et partout en
-              République Démocratique du Congo avec des solutions GPS,
-              de géolocalisation, de gestion de flotte, de télématique
-              embarquée et de technologies IoT.
+              Depuis Kinshasa, notre équipe vous aide à choisir et à installer
+              les équipements adaptés à vos véhicules. Nous vous accompagnons
+              dans leur prise en main, du suivi GPS à la vidéo embarquée.
             </p>
           </div>
         </section>
@@ -394,7 +392,7 @@ function About() {
         </section>
 
         <section
-          className="py-24 bg-hesabu text-white"
+          className="py-24 bg-hesabu-gradient text-white"
           aria-label="Technologies et services HESABU"
         >
           <div className="max-w-7xl mx-auto px-8">

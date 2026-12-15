@@ -2,6 +2,12 @@
 
 @theme {
   --color-hesabu: #e30613;
+  --color-hesabu-noir: #0b0b0d;
+}
+
+@utility bg-hesabu-gradient {
+  background-color: var(--color-hesabu-noir);
+  background-image: linear-gradient(to right, var(--color-hesabu), var(--color-hesabu-noir));
 }
 
 body {

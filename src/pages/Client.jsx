@@ -1,6 +1,5 @@
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import mapBg from "../assets/map-bg.webp";
 import SEO from "../components/SEO";
 
 function Client() {
@@ -18,30 +17,13 @@ function Client() {
       <main>
 
         <section
-          className="
-            relative
-            py-32
-            text-center
-            overflow-hidden
-          "
-          style={{
-            backgroundImage: `url(${mapBg})`,
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-            backgroundRepeat: "no-repeat",
-          }}
+          className="overflow-hidden bg-hesabu-gradient py-20 text-center text-white md:py-32"
           aria-labelledby="client-title"
         >
-
-          {/* Overlay */}
-          <div className="absolute inset-0 bg-white/70 backdrop-blur-[1px]"></div>
-
-          {/* Contenu */}
-          <div className="relative z-10 max-w-4xl mx-auto px-6">
+          <div className="mx-auto max-w-4xl px-6">
 
             <span
               className="
-                text-hesabu
                 uppercase
                 font-bold
                 tracking-[4px]
@@ -58,7 +40,6 @@ function Client() {
                 font-bold
                 mt-4
                 mb-6
-                text-gray-900
               "
             >
               Espace Client
@@ -68,19 +49,17 @@ function Client() {
               className="
                 text-lg
                 md:text-xl
-                text-gray-700
                 max-w-3xl
                 mx-auto
                 mb-4
                 leading-8
               "
             >
-              Accédez à votre plateforme HESABU pour suivre vos véhicules,
-              consulter les informations de géolocalisation, visualiser vos
-              rapports et gérer votre flotte.
+              Retrouvez vos véhicules sur la carte, consultez les trajets
+              et accédez à vos rapports de flotte en un seul endroit.
             </p>
 
-            <p className="mx-auto mb-8 max-w-3xl text-base/7 text-gray-700">
+            <p className="mx-auto mb-8 max-w-3xl text-base/7">
               Si la vidéosurveillance embarquée est activée sur votre compte,
               vous pouvez consulter la vidéo en direct des véhicules équipés.
             </p>
@@ -92,19 +71,18 @@ function Client() {
               aria-label="Ouvrir la plateforme GPS HESABU dans un nouvel onglet"
               className="
                 inline-block
-                bg-hesabu
-                text-white
+                bg-white
+                text-hesabu
                 px-8
                 py-4
                 rounded-xl
                 font-bold
                 text-lg
                 shadow-lg
-                hover:bg-gray-900
-                hover:scale-105
-                focus:outline-none
-                focus:ring-4
-                focus:ring-hesabu
+                hover:bg-gray-100
+                focus-visible:outline-2
+                focus-visible:outline-offset-4
+                focus-visible:outline-white
                 transition
                 duration-300
               "
@@ -115,7 +93,6 @@ function Client() {
             <p
               className="
                 text-sm
-                text-gray-700
                 mt-6
               "
             >

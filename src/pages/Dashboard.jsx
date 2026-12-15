@@ -11,25 +11,25 @@ function Dashboard() {
       />
 
       <main
-        className="min-h-screen bg-gray-100 p-6 md:p-10"
+        className="min-h-screen bg-hesabu-gradient p-6 md:p-10"
         aria-labelledby="dashboard-title"
       >
 
         <div className="max-w-7xl mx-auto">
 
-          <div className="mb-10">
-            <span className="text-hesabu uppercase font-bold tracking-[4px]">
+          <div className="mb-10 text-white">
+            <span className="uppercase font-bold tracking-[4px]">
               HESABU SARLU
             </span>
 
             <h1
               id="dashboard-title"
-              className="text-4xl md:text-5xl font-bold mt-4 text-gray-900"
+              className="text-4xl md:text-5xl font-bold mt-4"
             >
               Dashboard Administrateur
             </h1>
 
-            <p className="text-gray-700 mt-3">
+            <p className="mt-3">
               Vue d’ensemble des demandes et utilisateurs.
             </p>
           </div>

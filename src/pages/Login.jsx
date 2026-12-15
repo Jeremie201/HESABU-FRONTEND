@@ -26,7 +26,7 @@ function Login() {
           flex
           items-center
           justify-center
-          bg-gray-100
+          bg-hesabu-gradient
           px-6
         "
       >

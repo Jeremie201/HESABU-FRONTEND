@@ -4,7 +4,6 @@ import axios from "axios";
 import toast from "react-hot-toast";
 import { FaWhatsapp } from "react-icons/fa";
 
-import mapBg from "../assets/map-bg.webp";
 import { cameraQuoteUrl } from "../data/equipment";
 
 function ContactSection() {
@@ -61,22 +60,14 @@ function ContactSection() {
   return (
     <>
       <section
-        className="relative py-20 md:py-24 overflow-hidden"
-        style={{
-          backgroundImage: `url(${mapBg})`,
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-          backgroundRepeat: "no-repeat",
-        }}
+        className="overflow-hidden bg-hesabu-gradient py-16 md:py-24"
         aria-labelledby="contact-title"
       >
-        <div className="absolute inset-0 bg-white/80 backdrop-blur-[1px]"></div>
+        <div className="mx-auto max-w-6xl px-6 md:px-8">
 
-        <div className="relative z-10 max-w-6xl mx-auto px-6 md:px-8">
+          <div className="mb-14 text-center text-white">
 
-          <div className="text-center mb-14">
-
-            <span className="text-hesabu uppercase font-bold tracking-[4px]">
+            <span className="uppercase font-bold tracking-[4px]">
               HESABU SARLU
             </span>
 
@@ -87,7 +78,6 @@ function ContactSection() {
                 sm:text-5xl
                 lg:text-6xl
                 font-extrabold
-                text-gray-900
                 mt-4
                 mb-6
                 leading-tight
@@ -98,16 +88,13 @@ function ContactSection() {
               à Kinshasa
             </h1>
 
-            <p className="text-lg md:text-xl text-gray-700 max-w-4xl mx-auto leading-8">
-              Besoin d’une solution GPS, de gestion de flotte, de télématique
-              ou de vidéosurveillance embarquée ?
-              L'équipe HESABU SARLU vous accompagne à Kinshasa
-              et en République Démocratique du Congo pour
-              étudier votre besoin et vous proposer une solution adaptée.
+            <p className="mx-auto max-w-3xl text-lg/8 md:text-xl/8">
+              Un véhicule à protéger ou une flotte à équiper ? Parlez-nous de votre projet.
+              Notre équipe à Kinshasa vous aide à choisir la solution GPS ou vidéo adaptée.
             </p>
             <Link
               to={cameraQuoteUrl}
-              className="mt-4 inline-block font-semibold text-hesabu underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-hesabu"
+              className="mt-4 inline-block font-semibold underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
               Demander un devis pour une caméra embarquée
             </Link>
@@ -117,8 +104,7 @@ function ContactSection() {
 
             <article
               className="
-                bg-white/90
-                backdrop-blur-md
+                bg-white
                 rounded-2xl
                 p-7
                 shadow-lg
@@ -156,8 +142,7 @@ function ContactSection() {
 
             <article
               className="
-                bg-white/90
-                backdrop-blur-md
+                bg-white
                 rounded-2xl
                 p-7
                 shadow-lg
@@ -196,8 +181,7 @@ function ContactSection() {
 
             <article
               className="
-                bg-white/90
-                backdrop-blur-md
+                bg-white
                 rounded-2xl
                 p-7
                 shadow-lg
@@ -290,22 +274,21 @@ function ContactSection() {
             aria-labelledby="contact-form-title"
           >
 
-            <div className="text-center mb-8">
+            <div className="mb-8 text-center text-white">
 
               <h2
                 id="contact-form-title"
-                className="text-3xl md:text-4xl font-bold text-gray-900 mb-4"
+                className="mb-4 text-3xl font-bold md:text-4xl"
               >
                 Parlez-nous de votre projet
               </h2>
 
               <p
                 id="contact-form-description"
-                className="text-lg text-gray-700 leading-8"
+                className="text-lg/8"
               >
-                Installation GPS, gestion de flotte, suivi de véhicules,
-                sécurité, télématique ou IoT : décrivez votre besoin
-                et notre équipe vous répondra.
+                Indiquez le nombre de véhicules et les équipements qui vous intéressent.
+                Notre équipe vous répondra avec une proposition adaptée.
               </p>
 
             </div>
@@ -316,8 +299,7 @@ function ContactSection() {
               aria-describedby="contact-form-description"
               aria-busy={loading}
               className="
-                bg-white/95
-                backdrop-blur-md
+                bg-white
                 rounded-3xl
                 p-6
                 md:p-10
@@ -592,23 +574,20 @@ function ContactSection() {
           </div>
 
           <div
-            className="max-w-4xl mx-auto text-center mt-20"
+            className="mx-auto mt-20 max-w-4xl text-center text-white"
             aria-labelledby="contact-local-title"
           >
 
             <h2
               id="contact-local-title"
-              className="text-3xl md:text-4xl font-bold text-gray-900 mb-6"
+              className="mb-6 text-3xl font-bold md:text-4xl"
             >
               Solutions GPS et gestion de flotte à Kinshasa
             </h2>
 
-            <p className="text-lg text-gray-700 leading-8">
-              HESABU SARLU accompagne les entreprises, institutions,
-              transporteurs et particuliers à Kinshasa et en République
-              Démocratique du Congo dans leurs projets de géolocalisation,
-              de suivi de véhicules, de gestion de flotte, de télématique
-              et de technologies IoT.
+            <p className="text-lg/8">
+              À Kinshasa et en RDC, nos équipes vous accompagnent du choix de
+              l’équipement à sa prise en main, pour un véhicule comme pour toute une flotte.
             </p>
 
           </div>
