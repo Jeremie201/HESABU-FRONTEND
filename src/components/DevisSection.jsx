@@ -106,7 +106,8 @@ function DevisSection() {
           border
           border-gray-400
           rounded-xl
-          p-4
+          px-3
+          py-4
           bg-white
           text-gray-900
           focus:outline-none
@@ -137,7 +138,7 @@ function DevisSection() {
         </option>
 
         <option value={christmasServices.get("carburant")}>
-          Gestion du carburant avec géolocalisation
+          Gestion du carburant et GPS
         </option>
 
         <option value={christmasServices.get("coupure")}>
@@ -145,7 +146,7 @@ function DevisSection() {
         </option>
 
         <option value={christmasServices.get("camera")}>
-          Caméra embarquée à double objectif
+          Caméra à double objectif
         </option>
 
         <option value="Toutes les solutions">
@@ -347,7 +348,8 @@ function DevisSection() {
               bg-white/95
               backdrop-blur-md
               rounded-3xl
-              p-6
+              p-4
+              sm:p-6
               md:p-10
               shadow-xl
               grid
