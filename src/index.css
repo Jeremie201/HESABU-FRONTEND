@@ -1,6 +1,21 @@
 @import "tailwindcss";
 
+@theme {
+  --color-red-50: #fff4f4;
+  --color-red-100: #ffe4e6;
+  --color-red-200: #fecdd2;
+  --color-red-300: #fda7af;
+  --color-red-400: #f97782;
+  --color-red-500: #eb4653;
+  --color-red-600: #df1e2d;
+  --color-red-700: #be1727;
+  --color-red-800: #9b1321;
+  --color-red-900: #78111b;
+  --color-red-950: #43080e;
+  --color-champagne: #ffe1ac;
+  --color-champagne-light: #fff0d3;
+}
+
 body {
   margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
 }

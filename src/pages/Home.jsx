@@ -4,8 +4,11 @@ import ChristmasOffer from "../components/ChristmasOffer";
 import WhyChooseUs from "../components/WhyChooseUs";
 import Footer from "../components/Footer";
 import SEO from "../components/SEO";
+import { isChristmasOfferActive } from "../data/christmasOffer";
 
 function Home() {
+  const christmasActive = isChristmasOfferActive();
+
   return (
     <>
       <SEO
@@ -19,9 +22,9 @@ function Home() {
       <Navbar />
 
       <main>
-        <ChristmasOffer />
+        {christmasActive && <ChristmasOffer />}
 
-        <Hero />
+        <Hero followsChristmasOffer={christmasActive} />
 
         <WhyChooseUs />
       </main>
