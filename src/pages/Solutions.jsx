@@ -1,10 +1,7 @@
 import Navbar from "../components/Navbar";
 import SolutionsSection from "../components/SolutionsSection";
 import Footer from "../components/Footer";
-
-import { Link } from "react-router-dom";
-
-import mapBg from "../assets/map-bg.webp";
+import QuoteSection from "../components/QuoteSection";
 
 import SEO from "../components/SEO";
 
@@ -27,7 +24,7 @@ function Solutions() {
 
         <section
           className="
-            bg-hesabu
+            bg-hesabu-gradient
             text-white
             py-16
             md:py-24
@@ -60,17 +57,13 @@ function Solutions() {
             </h1>
 
             <p className="text-xl text-white max-w-4xl mx-auto leading-8">
-              HESABU SARLU propose des solutions intelligentes de
-              géolocalisation GPS, de gestion de flotte, de télématique
-              et de vidéosurveillance embarquée pour les entreprises, institutions,
-              transporteurs et particuliers à Kinshasa et partout en
-              République Démocratique du Congo.
+              Centralisez la position de vos véhicules, les données de carburant
+              et la vidéo embarquée pour décider plus vite au quotidien.
             </p>
 
             <p className="text-lg text-white max-w-4xl mx-auto leading-8 mt-5">
-              Nos technologies permettent de suivre les véhicules en temps réel,
-              contrôler les opérations, surveiller la consommation de carburant,
-              renforcer la sécurité et améliorer les performances de votre flotte.
+              Choisissez les fonctions utiles à votre activité, du suivi d’un seul
+              véhicule à la gestion d’une flotte de transport.
             </p>
 
             <div
@@ -142,81 +135,9 @@ function Solutions() {
 
         <SolutionsSection />
 
-        {/* CTA */}
-
-        <section
-          className="relative py-24 overflow-hidden"
-          style={{
-            backgroundImage: `url(${mapBg})`,
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-            backgroundRepeat: "no-repeat",
-          }}
-          aria-labelledby="solutions-cta-title"
-        >
-          <div className="absolute inset-0 bg-white/70 backdrop-blur-[1px]"></div>
-
-          <div className="relative z-10 max-w-5xl mx-auto text-center px-6 md:px-8">
-
-            <span className="text-hesabu uppercase font-bold tracking-[4px]">
-              Votre flotte, votre solution
-            </span>
-
-            <h2
-              id="solutions-cta-title"
-              className="
-                text-3xl
-                sm:text-4xl
-                lg:text-5xl
-                font-bold
-                text-gray-900
-                mt-4
-                mb-6
-              "
-            >
-              Besoin d'une solution de gestion de flotte sur mesure ?
-            </h2>
-
-            <p className="text-lg md:text-xl text-gray-700 mb-4 leading-8">
-              Nos experts vous accompagnent dans le choix et le déploiement
-              d’une solution GPS, télématique et IoT adaptée à vos véhicules,
-              à votre activité et aux besoins de votre flotte.
-            </p>
-
-            <p className="text-lg text-gray-700 mb-10 leading-8">
-              Que votre entreprise soit basée à Kinshasa ou ailleurs en
-              République Démocratique du Congo, HESABU vous aide à suivre,
-              sécuriser et optimiser vos opérations grâce à des solutions
-              technologiques adaptées.
-            </p>
-
-            <Link
-              to="/devis"
-              className="
-                inline-block
-                bg-hesabu
-                text-white
-                px-8
-                md:px-10
-                py-4
-                rounded-xl
-                font-bold
-                text-lg
-                shadow-xl
-                hover:bg-gray-900
-                hover:scale-105
-                focus:outline-none
-                focus:ring-4
-                focus:ring-hesabu
-                transition
-                duration-300
-              "
-            >
-              Demander un devis pour votre flotte
-            </Link>
-
-          </div>
-        </section>
+        <QuoteSection headingId="solutions-cta-title">
+          Besoin d'une solution de gestion de flotte sur mesure ?
+        </QuoteSection>
 
       </main>
 

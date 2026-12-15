@@ -4,7 +4,6 @@ import axios from "axios";
 import toast from "react-hot-toast";
 import { LuGift } from "react-icons/lu";
 
-import mapBg from "../assets/map-bg.webp";
 import {
   christmasOfferId,
   christmasOfferLastDay,
@@ -161,24 +160,14 @@ function DevisSection() {
 
   return (
     <section
-      className={`relative overflow-hidden ${showServiceFirst ? "bg-gray-50 py-9 md:py-14" : "py-20 md:py-24"}`}
-      style={showServiceFirst ? undefined : {
-        backgroundImage: `url(${mapBg})`,
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-        backgroundRepeat: "no-repeat",
-      }}
+      className={`overflow-hidden bg-hesabu-gradient ${showServiceFirst ? "py-9 md:py-14" : "py-16 md:py-24"}`}
       aria-labelledby="devis-title"
     >
-      {!showServiceFirst && (
-        <div className="absolute inset-0 bg-white/80 backdrop-blur-[1px]" aria-hidden="true" />
-      )}
-
-      <div className="relative z-10 max-w-6xl mx-auto px-6 md:px-8">
+      <div className="mx-auto max-w-6xl px-6 md:px-8">
 
         {/* TITRE PRINCIPAL */}
 
-        <div className={`text-center ${showServiceFirst ? "mb-8" : "mb-14"}`}>
+        <div className={`text-center text-white ${showServiceFirst ? "mb-8" : "mb-14"}`}>
 
           {isChristmasQuote ? (
             <p className="inline-flex items-center gap-2 rounded-full border border-gray-200 bg-white px-3.5 py-2 text-sm font-semibold text-hesabu">
@@ -186,14 +175,14 @@ function DevisSection() {
               Offre valable jusqu’au {christmasOfferLastDay}
             </p>
           ) : (
-            <span className="text-hesabu uppercase font-bold tracking-[4px]">
+            <span className="uppercase font-bold tracking-[4px]">
               HESABU SARLU
             </span>
           )}
 
           <h1
             id="devis-title"
-            className={`mt-4 mb-4 leading-tight font-extrabold tracking-tight text-gray-900 sm:text-5xl lg:text-6xl ${isChristmasQuote ? "text-3xl" : "text-4xl"}`}
+            className={`mt-4 mb-4 leading-tight font-extrabold tracking-tight sm:text-5xl lg:text-6xl ${isChristmasQuote ? "text-3xl" : "text-4xl"}`}
           >
             {isChristmasQuote ? (
               "Votre devis de Noël"
@@ -210,11 +199,11 @@ function DevisSection() {
 
           <p
             id={showServiceFirst ? "devis-description" : undefined}
-            className={`mx-auto text-gray-700 ${showServiceFirst ? "max-w-lg text-base/7 sm:text-lg/8" : "max-w-4xl text-lg/8 md:text-xl/8"}`}
+            className={`mx-auto ${showServiceFirst ? "max-w-lg text-base/7 sm:text-lg/8" : "max-w-3xl text-lg/8 md:text-xl/8"}`}
           >
             {isChristmasQuote
-              ? "Choisissez une solution et indiquez combien de véhicules vous souhaitez équiper."
-              : "Équipez vos véhicules d’un GPS, d’une caméra embarquée ou d’une solution de gestion de flotte. HESABU SARLU vous prépare une proposition adaptée à votre activité à Kinshasa et en RDC."}
+              ? "Choisissez votre équipement et indiquez combien de véhicules vous souhaitez équiper pour recevoir votre devis de Noël."
+              : "Indiquez vos besoins en GPS, en caméra embarquée ou en gestion de flotte. HESABU vous prépare un devis adapté à vos véhicules et à votre activité."}
           </p>
 
           {christmasOfferActive && !isChristmasQuote && (
@@ -232,8 +221,7 @@ function DevisSection() {
 
           <article
             className="
-              bg-white/90
-              backdrop-blur-md
+              bg-white
               rounded-2xl
               p-7
               shadow-lg
@@ -261,8 +249,7 @@ function DevisSection() {
 
           <article
             className="
-              bg-white/90
-              backdrop-blur-md
+              bg-white
               rounded-2xl
               p-7
               shadow-lg
@@ -290,8 +277,7 @@ function DevisSection() {
 
           <article
             className="
-              bg-white/90
-              backdrop-blur-md
+              bg-white
               rounded-2xl
               p-7
               shadow-lg
@@ -323,21 +309,20 @@ function DevisSection() {
 
         <div className="max-w-4xl mx-auto">
 
-          <div hidden={showServiceFirst} className="text-center mb-8">
+          <div hidden={showServiceFirst} className="mb-8 text-center text-white">
 
             <h2
               id="devis-form-title"
-              className="text-3xl md:text-4xl font-bold text-gray-900 mb-4"
+              className="mb-4 text-3xl font-bold md:text-4xl"
             >
               Parlez-nous de votre flotte
             </h2>
 
             <p
               id="devis-form-description"
-              className="text-lg text-gray-700 leading-8"
+              className="text-lg/8"
             >
-              Remplissez le formulaire ci-dessous pour recevoir une proposition adaptée
-              à vos besoins en GPS, géolocalisation, sécurité, carburant ou gestion de flotte.
+              Précisez le type de véhicule, la taille de votre flotte et la solution recherchée.
             </p>
 
           </div>
@@ -348,8 +333,7 @@ function DevisSection() {
             aria-describedby={showServiceFirst ? "devis-description" : "devis-form-description"}
             aria-busy={loading}
             className="
-              bg-white/95
-              backdrop-blur-md
+              bg-white
               rounded-3xl
               p-4
               sm:p-6
@@ -796,24 +780,20 @@ function DevisSection() {
         {/* TEXTE LOCAL / SEO */}
 
         <div
-          className="max-w-5xl mx-auto text-center mt-20"
+          className="mx-auto mt-20 max-w-5xl text-center text-white"
           aria-labelledby="devis-local-title"
         >
 
           <h2
             id="devis-local-title"
-            className="text-3xl md:text-4xl font-bold text-gray-900 mb-6"
+            className="mb-6 text-3xl font-bold md:text-4xl"
           >
             Devis GPS pour véhicules et flottes à Kinshasa
           </h2>
 
-          <p className="text-lg text-gray-700 leading-8">
-            HESABU SARLU accompagne les entreprises, institutions,
-            transporteurs et particuliers dans leurs projets de
-            géolocalisation GPS et de gestion de flotte à Kinshasa
-            et en République Démocratique du Congo. La solution proposée
-            dépend notamment du type de véhicule, du nombre de véhicules,
-            des fonctionnalités souhaitées et des besoins opérationnels.
+          <p className="text-lg/8">
+            D’un véhicule particulier à une flotte de transport, nous vous aidons à
+            choisir les équipements et les services utiles à votre activité en RDC.
           </p>
 
         </div>

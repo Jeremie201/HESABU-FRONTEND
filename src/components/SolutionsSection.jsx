@@ -1,5 +1,5 @@
 import mapBg from "../assets/map-bg.webp";
-import CameraServiceCard from "./CameraServiceCard";
+import ServiceFeatureCard from "./ServiceFeatureCard";
 
 function SolutionsSection() {
   return (
@@ -45,11 +45,8 @@ function SolutionsSection() {
           </h2>
 
           <p className="text-xl text-gray-700 max-w-4xl mx-auto leading-8">
-            HESABU SARLU propose à Kinshasa et partout en République
-            Démocratique du Congo des solutions de géolocalisation GPS,
-            de télématique, d’IoT et de gestion intelligente de flotte
-            adaptées aux particuliers, entreprises, transporteurs
-            et gestionnaires de véhicules.
+            Protégez votre voiture, suivez vos livraisons ou pilotez toute votre flotte
+            avec les fonctions dont vous avez besoin.
           </p>
 
         </div>
@@ -67,11 +64,6 @@ function SolutionsSection() {
             gap-8
           "
         >
-
-          <CameraServiceCard className="lg:col-span-4">
-            Associez la vidéo de la route et de l’habitacle à la géolocalisation GPS
-            pour visualiser un trajet ou documenter un incident sur un véhicule équipé.
-          </CameraServiceCard>
 
           {/* PARTICULIERS */}
 
@@ -262,151 +254,33 @@ function SolutionsSection() {
             </h2>
 
             <p className="text-xl text-gray-700 max-w-4xl mx-auto leading-8">
-              Une plateforme complète pour suivre les véhicules,
-              contrôler le carburant, renforcer la sécurité
-              et analyser les performances de votre flotte en temps réel.
+              Suivez vos véhicules, repérez les variations de carburant et retrouvez
+              les informations utiles pour réagir en cas d’incident.
             </p>
 
           </div>
 
-          <div
-            className="
-              grid
-              grid-cols-1
-              md:grid-cols-2
-              lg:grid-cols-4
-              gap-8
-            "
-          >
-
-            {/* GÉOLOCALISATION */}
-
-            <article
-              className="
-                bg-white/90
-                backdrop-blur-md
-                p-8
-                rounded-3xl
-                shadow-lg
-                border
-                border-gray-100
-                responsive-card
-              "
-            >
-              <div
-                className="text-5xl mb-4"
-                aria-hidden="true"
-              >
-                📍
-              </div>
-
-              <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                Géolocalisation GPS en temps réel
-              </h3>
-
-              <p className="text-gray-700 leading-7">
-                Visualisez la position de vos véhicules sur une carte,
-                consultez leurs déplacements et suivez votre flotte
-                en temps réel.
-              </p>
-            </article>
-
-            {/* CARBURANT */}
-
-            <article
-              className="
-                bg-white/90
-                backdrop-blur-md
-                p-8
-                rounded-3xl
-                shadow-lg
-                border
-                border-gray-100
-                responsive-card
-              "
-            >
-              <div
-                className="text-5xl mb-4"
-                aria-hidden="true"
-              >
-                ⛽
-              </div>
-
-              <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                Suivi et contrôle du carburant
-              </h3>
-
-              <p className="text-gray-700 leading-7">
-                Surveillez la consommation de carburant, identifiez
-                les variations inhabituelles et disposez de données
-                pour mieux maîtriser les coûts de votre flotte.
-              </p>
-            </article>
-
-            {/* COUPURE MOTEUR */}
-
-            <article
-              className="
-                bg-white/90
-                backdrop-blur-md
-                p-8
-                rounded-3xl
-                shadow-lg
-                border
-                border-gray-100
-                responsive-card
-              "
-            >
-              <div
-                className="text-5xl mb-4"
-                aria-hidden="true"
-              >
-                🛑
-              </div>
-
-              <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                Sécurité et immobilisation à distance
-              </h3>
-
-              <p className="text-gray-700 leading-7">
-                Selon l’équipement installé, certaines solutions permettent
-                de renforcer la protection du véhicule grâce à des fonctions
-                de sécurité et d’immobilisation contrôlée à distance.
-              </p>
-            </article>
-
-            {/* ALERTES */}
-
-            <article
-              className="
-                bg-white/90
-                backdrop-blur-md
-                p-8
-                rounded-3xl
-                shadow-lg
-                border
-                border-gray-100
-                responsive-card
-              "
-            >
-              <div
-                className="text-5xl mb-4"
-                aria-hidden="true"
-              >
-                🔔
-              </div>
-
-              <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                Alertes GPS intelligentes
-              </h3>
-
-              <p className="text-gray-700 leading-7">
-                Recevez des notifications concernant les excès de vitesse,
-                sorties de zone, mouvements inhabituels ou autres événements
-                définis pour votre flotte.
-              </p>
-            </article>
-
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+            <ServiceFeatureCard icon="📍" title="Géolocalisation GPS en temps réel">
+              Retrouvez vos véhicules sur la carte et consultez leurs déplacements
+              dès que vous en avez besoin.
+            </ServiceFeatureCard>
+            <ServiceFeatureCard icon="⛽" title="Suivi et contrôle du carburant">
+              Suivez la consommation et repérez les variations inhabituelles
+              pour mieux maîtriser le coût de vos trajets.
+            </ServiceFeatureCard>
+            <ServiceFeatureCard icon="🛑" title="Sécurité et immobilisation à distance">
+              Renforcez la protection de vos véhicules avec les fonctions de sécurité
+              et d’immobilisation disponibles sur les équipements compatibles.
+            </ServiceFeatureCard>
+            <ServiceFeatureCard icon="🔔" title="Alertes GPS intelligentes">
+              Recevez une notification en cas d’excès de vitesse, de sortie de zone
+              ou de mouvement inhabituel, selon vos réglages.
+            </ServiceFeatureCard>
+            <ServiceFeatureCard id="videosurveillance-embarquee" icon="📹" title="Vidéosurveillance embarquée">
+              Associez les images de la route et de l’habitacle à la position GPS.
+              Consultez la vidéo en direct sur les véhicules équipés et connectés.
+            </ServiceFeatureCard>
           </div>
 
         </div>
@@ -444,7 +318,7 @@ function SolutionsSection() {
         <div
           className="
             mt-24
-            bg-hesabu
+            bg-gray-950
             text-white
             rounded-3xl
             p-12

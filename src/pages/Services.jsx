@@ -1,11 +1,8 @@
-import { Link } from "react-router-dom";
-
 import Navbar from "../components/Navbar";
 import ServicesSection from "../components/ServicesSection";
 import Footer from "../components/Footer";
+import QuoteSection from "../components/QuoteSection";
 import SEO from "../components/SEO";
-
-import mapBg from "../assets/map-bg.webp";
 
 function Services() {
   return (
@@ -26,7 +23,7 @@ function Services() {
 
         <section
           className="
-            bg-hesabu
+            bg-hesabu-gradient
             text-white
             py-16
             md:py-24
@@ -76,11 +73,8 @@ function Services() {
                 leading-8
               "
             >
-              HESABU SARLU propose des services professionnels de
-              géolocalisation GPS, de suivi de véhicules, de gestion de flotte,
-              de télématique embarquée, de sécurité automobile et de
-              vidéosurveillance embarquée à Kinshasa et en République
-              Démocratique du Congo.
+              Retrouvez vos véhicules en temps réel, recevez vos alertes et
+              gardez le contrôle de vos déplacements depuis une même plateforme.
             </p>
 
             <p
@@ -93,10 +87,8 @@ function Services() {
                 mt-5
               "
             >
-              Nos solutions permettent aux entreprises, institutions,
-              transporteurs et particuliers de suivre leurs véhicules en temps
-              réel, mieux contrôler leurs opérations, réduire les coûts
-              d'exploitation et renforcer la sécurité de leurs actifs.
+              Notre équipe à Kinshasa vous conseille et installe les équipements
+              adaptés à vos besoins, du boîtier GPS à la caméra embarquée.
             </p>
 
             <div
@@ -187,71 +179,9 @@ function Services() {
 
         <ServicesSection />
 
-        {/* CTA */}
-
-        <section
-          className="relative py-24 overflow-hidden"
-          style={{
-            backgroundImage: `url(${mapBg})`,
-            backgroundSize: "cover",
-            backgroundPosition: "center",
-            backgroundRepeat: "no-repeat",
-          }}
-          aria-labelledby="services-cta-title"
-        >
-          <div className="absolute inset-0 bg-white/70 backdrop-blur-[1px]"></div>
-
-          <div className="relative z-10 max-w-5xl mx-auto text-center px-6 md:px-8">
-
-            <span className="text-hesabu uppercase font-bold tracking-[4px]">
-              Votre projet
-            </span>
-
-            <h2
-              id="services-cta-title"
-              className="text-3xl md:text-5xl font-bold text-gray-900 mt-4 mb-6"
-            >
-              Besoin d'une solution GPS adaptée à votre flotte ?
-            </h2>
-
-            <p className="text-lg md:text-xl text-gray-700 mb-4 leading-8">
-              Nos équipes vous accompagnent dans le choix d'une solution de
-              géolocalisation, de télématique et de gestion de flotte adaptée
-              à vos véhicules et à votre activité.
-            </p>
-
-            <p className="text-lg text-gray-700 mb-10 leading-8">
-              Que votre activité soit basée à Kinshasa ou ailleurs en
-              République Démocratique du Congo, HESABU vous aide à mettre
-              en place une solution de suivi GPS adaptée à vos besoins.
-            </p>
-
-            <Link
-              to="/devis"
-              className="
-                inline-block
-                bg-hesabu
-                text-white
-                px-10
-                py-4
-                rounded-xl
-                font-bold
-                text-lg
-                shadow-xl
-                hover:bg-gray-900
-                hover:scale-105
-                focus:outline-none
-                focus:ring-4
-                focus:ring-hesabu
-                transition
-                duration-300
-              "
-            >
-              Demander un devis GPS
-            </Link>
-
-          </div>
-        </section>
+        <QuoteSection headingId="services-cta-title">
+          Besoin d'une solution GPS adaptée à votre flotte ?
+        </QuoteSection>
 
       </main>
 

@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import ScrollToTop from "./components/ScrollToTop";
+import ChristmasSnow from "./components/ChristmasSnow";
 
 import Home from "./pages/Home";
 import Services from "./pages/Services";
@@ -26,6 +27,7 @@ function App() {
     <BrowserRouter>
 
       <ScrollToTop />
+      <ChristmasSnow />
 
       {/* Publicité temporaire HESABU */}
       <TemporaryAds />

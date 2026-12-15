@@ -41,7 +41,7 @@ function Ressources() {
 
         <section
           className="
-            bg-hesabu
+            bg-hesabu-gradient
             text-white
             py-16
             md:py-24
@@ -74,16 +74,13 @@ function Ressources() {
             </h1>
 
             <p className="text-xl text-white max-w-4xl mx-auto leading-8">
-              Découvrez les guides, conseils et analyses de HESABU pour mieux
-              comprendre la géolocalisation GPS, la gestion intelligente de
-              flotte, la télématique, le contrôle du carburant, la sécurité
-              automobile, la vidéo embarquée et les technologies IoT.
+              Comparez le suivi GPS, la surveillance du carburant et la vidéo
+              embarquée pour choisir les fonctions utiles à vos véhicules.
             </p>
 
             <p className="text-lg text-white max-w-4xl mx-auto leading-8 mt-5">
-              Nos ressources s’adressent aux entreprises, gestionnaires de
-              flotte, transporteurs et particuliers à Kinshasa et partout en
-              République Démocratique du Congo.
+              Retrouvez des conseils concrets pour mieux suivre vos trajets
+              et organiser votre flotte à Kinshasa et en RDC.
             </p>
 
           </div>
@@ -468,7 +465,7 @@ function Ressources() {
         {/* CTA */}
 
         <section
-          className="bg-hesabu text-white py-24"
+          className="bg-hesabu-gradient text-white py-24"
           aria-labelledby="ressources-cta-title"
         >
           <div className="max-w-5xl mx-auto text-center px-6">

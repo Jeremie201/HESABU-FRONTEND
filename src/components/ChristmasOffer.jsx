@@ -4,7 +4,6 @@ import {
   LuGift,
   LuMapPin,
   LuShieldCheck,
-  LuSnowflake,
   LuVideo,
 } from "react-icons/lu";
 
@@ -39,33 +38,15 @@ const equipment = [
   },
 ];
 
-const snowflakes = Array.from({ length: 36 }, (_, index) => ({
-  left: `${(index * 37 + 5) % 99}%`,
-  "--flake-size": `${6 + ((index * 7) % 15)}px`,
-  "--flake-duration": `${9 + ((index * 3) % 12)}s`,
-  "--flake-delay": `-${(index * 3.7) % 17}s`,
-  "--flake-drift": `${(index % 2 === 0 ? 1 : -1) * (23 + ((index * 13) % 46))}px`,
-  "--flake-opacity": 0.32 + (index % 5) * 0.12,
-  "--flake-rotation": `${(index * 17) % 60}deg`,
-}));
-
 export default function ChristmasOffer() {
   return (
     <>
-      <section className="relative isolate overflow-hidden bg-hesabu text-white" aria-labelledby="christmas-offer-title">
-        <div className="christmas-snow" aria-hidden="true">
-          {snowflakes.map((style) => (
-            <span className="christmas-snow__track" key={style.left} style={style}>
-              <LuSnowflake className="christmas-snow__flake" strokeWidth={1.5} />
-            </span>
-          ))}
-        </div>
-
+      <section className="overflow-hidden bg-hesabu-gradient text-white" aria-labelledby="christmas-offer-title">
         <div className="christmas-hero__inner mx-auto grid max-w-7xl items-center gap-7 px-6 py-9 sm:py-14 md:px-8 lg:gap-10 lg:py-18">
           <div className="relative z-2 min-w-0">
             <p className="mb-5 inline-flex items-center gap-2.5 text-sm font-semibold tracking-wide">
               <LuGift aria-hidden="true" className="size-5 shrink-0" />
-              Tous nos dispositifs en promotion
+              Offres de Noël sur tous nos équipements
             </p>
 
             <h1 id="christmas-offer-title" className="christmas-hero__title">
@@ -73,8 +54,8 @@ export default function ChristmasOffer() {
             </h1>
 
             <p className="mt-5 max-w-[28rem] text-base/7 text-white sm:text-lg/8">
-              Suivez vos véhicules en temps réel et renforcez leur sécurité.
-              Équipez votre voiture ou votre flotte aux tarifs de Noël.
+              Suivez vos véhicules en temps réel et recevez des alertes où que vous soyez.
+              Profitez des offres de Noël pour équiper votre voiture ou votre flotte.
             </p>
 
             <div className="mt-7 flex flex-wrap gap-3 sm:mt-8">
@@ -95,15 +76,15 @@ export default function ChristmasOffer() {
             </div>
           </div>
 
-          <div className="media-frame aspect-[3/2] min-w-0 rounded-2xl border border-white/65">
+          <div className="media-frame aspect-[35/17] min-w-0 overflow-visible">
             <img
               src={christmasPhoto}
               alt=""
-              width="1280"
-              height="853"
+              width="1400"
+              height="680"
               fetchPriority="high"
               decoding="async"
-              className="size-full object-cover object-center"
+              className="christmas-hero__vehicle size-full object-contain"
             />
           </div>
         </div>
