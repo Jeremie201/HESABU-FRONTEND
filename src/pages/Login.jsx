@@ -46,7 +46,7 @@ function Login() {
         >
           <div className="text-center mb-8">
 
-            <span className="text-red-700 uppercase font-bold tracking-[4px]">
+            <span className="text-hesabu uppercase font-bold tracking-[4px]">
               HESABU SARLU
             </span>
 
@@ -88,8 +88,8 @@ function Login() {
                 placeholder:text-gray-500
                 focus:outline-none
                 focus:ring-4
-                focus:ring-red-300
-                focus:border-red-700
+                focus:ring-hesabu
+                focus:border-hesabu
               "
               value={email}
               onChange={(e) => setEmail(e.target.value)}
@@ -124,8 +124,8 @@ function Login() {
                 placeholder:text-gray-500
                 focus:outline-none
                 focus:ring-4
-                focus:ring-red-300
-                focus:border-red-700
+                focus:ring-hesabu
+                focus:border-hesabu
               "
               value={password}
               onChange={(e) => setPassword(e.target.value)}
@@ -139,15 +139,15 @@ function Login() {
             type="submit"
             className="
               w-full
-              bg-red-700
-              hover:bg-red-800
+              bg-hesabu
+              hover:bg-gray-900
               text-white
               py-4
               rounded-xl
               font-bold
               focus:outline-none
               focus:ring-4
-              focus:ring-red-300
+              focus:ring-hesabu
               transition
               duration-300
             "

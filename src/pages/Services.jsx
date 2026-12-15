@@ -12,7 +12,7 @@ function Services() {
     <>
       <SEO
         title="Services GPS et Géolocalisation à Kinshasa et en RDC | HESABU"
-        description="Découvrez les services GPS de HESABU à Kinshasa et en RDC : géolocalisation de véhicules, gestion de flotte, télématique, sécurité anti-vol, suivi carburant et surveillance en temps réel."
+        description="Découvrez les services HESABU à Kinshasa et en RDC. Suivi GPS, gestion de flotte, suivi du carburant et vidéosurveillance embarquée."
         keywords="services GPS Kinshasa, GPS RDC, géolocalisation véhicule Kinshasa, gestion de flotte RDC, suivi GPS véhicules, télématique RDC, sécurité anti-vol, suivi carburant, IoT Kinshasa"
         image="https://hesabudrc.com/hesabusend.png"
         url="https://hesabudrc.com/services"
@@ -26,10 +26,7 @@ function Services() {
 
         <section
           className="
-            bg-gradient-to-br
-            from-red-700
-            via-red-600
-            to-black
+            bg-hesabu
             text-white
             py-16
             md:py-24
@@ -47,7 +44,7 @@ function Services() {
               text-center
             "
           >
-            <span className="uppercase tracking-[5px] text-red-100 font-semibold">
+            <span className="uppercase tracking-[5px] text-white font-semibold">
               HESABU SERVICES
             </span>
 
@@ -73,7 +70,7 @@ function Services() {
             <p
               className="
                 text-xl
-                text-red-100
+                text-white
                 max-w-4xl
                 mx-auto
                 leading-8
@@ -81,14 +78,15 @@ function Services() {
             >
               HESABU SARLU propose des services professionnels de
               géolocalisation GPS, de suivi de véhicules, de gestion de flotte,
-              de télématique embarquée et de sécurité automobile à Kinshasa
-              et partout en République Démocratique du Congo.
+              de télématique embarquée, de sécurité automobile et de
+              vidéosurveillance embarquée à Kinshasa et en République
+              Démocratique du Congo.
             </p>
 
             <p
               className="
                 text-lg
-                text-red-100
+                text-white
                 max-w-4xl
                 mx-auto
                 leading-8
@@ -125,7 +123,7 @@ function Services() {
                   24/7
                 </p>
 
-                <p className="mt-2 text-red-100">
+                <p className="mt-2 text-white">
                   Surveillance continue
                 </p>
               </div>
@@ -142,7 +140,7 @@ function Services() {
                   GPS
                 </p>
 
-                <p className="mt-2 text-red-100">
+                <p className="mt-2 text-white">
                   Suivi en temps réel
                 </p>
               </div>
@@ -159,7 +157,7 @@ function Services() {
                   IoT
                 </p>
 
-                <p className="mt-2 text-red-100">
+                <p className="mt-2 text-white">
                   Véhicules connectés
                 </p>
               </div>
@@ -177,7 +175,7 @@ function Services() {
                   📈
                 </p>
 
-                <p className="mt-2 text-red-100">
+                <p className="mt-2 text-white">
                   Performance de flotte
                 </p>
               </div>
@@ -205,7 +203,7 @@ function Services() {
 
           <div className="relative z-10 max-w-5xl mx-auto text-center px-6 md:px-8">
 
-            <span className="text-red-700 uppercase font-bold tracking-[4px]">
+            <span className="text-hesabu uppercase font-bold tracking-[4px]">
               Votre projet
             </span>
 
@@ -232,7 +230,7 @@ function Services() {
               to="/devis"
               className="
                 inline-block
-                bg-red-700
+                bg-hesabu
                 text-white
                 px-10
                 py-4
@@ -240,11 +238,11 @@ function Services() {
                 font-bold
                 text-lg
                 shadow-xl
-                hover:bg-red-800
+                hover:bg-gray-900
                 hover:scale-105
                 focus:outline-none
                 focus:ring-4
-                focus:ring-red-300
+                focus:ring-hesabu
                 transition
                 duration-300
               "

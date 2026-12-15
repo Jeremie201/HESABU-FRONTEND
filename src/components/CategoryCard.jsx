@@ -13,16 +13,17 @@ function CategoryCard({
       aria-label={`Explorer : ${title}`}
       className="
         group
+        responsive-card
         bg-white
         rounded-3xl
-        p-8
+        p-5
+        sm:p-8
         shadow-lg
-        hover:shadow-2xl
-        hover:-translate-y-2
-        transition
-        duration-300
         border
         border-gray-100
+        focus-visible:outline-2
+        focus-visible:outline-offset-2
+        focus-visible:outline-hesabu
       "
     >
       {/* ICÔNE */}
@@ -38,10 +39,10 @@ function CategoryCard({
           mb-6
           transition
           duration-300
-          group-hover:scale-110
+          motion-safe:group-hover:scale-105
           ${
             color === "red"
-              ? "bg-red-100 text-red-600"
+              ? "bg-gray-50 text-hesabu"
               : "bg-gray-100 text-gray-700"
           }
         `}
@@ -57,7 +58,7 @@ function CategoryCard({
           font-bold
           text-gray-900
           mb-3
-          group-hover:text-red-600
+          group-hover:text-hesabu
           transition
         "
       >
@@ -75,9 +76,9 @@ function CategoryCard({
           inline-flex
           items-center
           mt-6
-          text-red-600
+          text-hesabu
           font-semibold
-          group-hover:translate-x-1
+          motion-safe:group-hover:translate-x-1
           transition
           duration-300
         "

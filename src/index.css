@@ -1,21 +1,73 @@
 @import "tailwindcss";
 
 @theme {
-  --color-red-50: #fff4f4;
-  --color-red-100: #ffe4e6;
-  --color-red-200: #fecdd2;
-  --color-red-300: #fda7af;
-  --color-red-400: #f97782;
-  --color-red-500: #eb4653;
-  --color-red-600: #df1e2d;
-  --color-red-700: #be1727;
-  --color-red-800: #9b1321;
-  --color-red-900: #78111b;
-  --color-red-950: #43080e;
-  --color-champagne: #ffe1ac;
-  --color-champagne-light: #fff0d3;
+  --color-hesabu: #e30613;
 }
 
 body {
   margin: 0;
+}
+
+main :is(h1, h2, h3) {
+  overflow-wrap: break-word;
+}
+
+@media (width < 26rem) {
+  main h1:not(.christmas-hero__title) {
+    font-size: min(2.25rem, 8.9vw);
+  }
+}
+
+@layer components {
+  .media-frame {
+    display: block;
+    overflow: hidden;
+  }
+
+  .media-frame img {
+    transition: transform 250ms ease;
+  }
+
+  .responsive-card {
+    min-width: 0;
+    transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+  }
+
+  .responsive-card:focus-within {
+    border-color: var(--color-hesabu);
+  }
+
+  .responsive-action:active {
+    transform: translateY(1px);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .media-frame:hover img,
+    .media-frame:focus-visible img,
+    .responsive-card:hover .media-frame img,
+    .responsive-card:focus-within .media-frame img {
+      transform: scale(1.045);
+    }
+
+    .responsive-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 28px rgb(17 24 39 / 0.12);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .media-frame img,
+    .responsive-card {
+      transition: none;
+    }
+
+    .media-frame:hover img,
+    .media-frame:focus-visible img,
+    .responsive-card:hover .media-frame img,
+    .responsive-card:focus-within .media-frame img,
+    .responsive-card:hover,
+    .responsive-action:active {
+      transform: none;
+    }
+  }
 }

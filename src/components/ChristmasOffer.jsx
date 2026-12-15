@@ -1,11 +1,8 @@
-import { useState } from "react";
 import { Link } from "react-router-dom";
 import {
   LuFuel,
   LuGift,
   LuMapPin,
-  LuPause,
-  LuPlay,
   LuShieldCheck,
   LuSnowflake,
   LuVideo,
@@ -53,26 +50,10 @@ const snowflakes = Array.from({ length: 36 }, (_, index) => ({
 }));
 
 export default function ChristmasOffer() {
-  const [snowPaused, setSnowPaused] = useState(false);
-  const snowAction = snowPaused
-    ? "Relancer la chute des flocons"
-    : "Mettre les flocons en pause";
-
   return (
     <>
-      <section className="christmas-hero" aria-labelledby="christmas-offer-title">
-        <div className="christmas-hero__photo">
-          <img
-            src={christmasPhoto}
-            alt=""
-            width="1280"
-            height="853"
-            fetchPriority="high"
-            decoding="async"
-          />
-        </div>
-
-        <div className="christmas-snow" data-paused={snowPaused} aria-hidden="true">
+      <section className="relative isolate overflow-hidden bg-hesabu text-white" aria-labelledby="christmas-offer-title">
+        <div className="christmas-snow" aria-hidden="true">
           {snowflakes.map((style) => (
             <span className="christmas-snow__track" key={style.left} style={style}>
               <LuSnowflake className="christmas-snow__flake" strokeWidth={1.5} />
@@ -80,10 +61,10 @@ export default function ChristmasOffer() {
           ))}
         </div>
 
-        <div className="christmas-hero__inner mx-auto max-w-7xl px-6 md:px-8">
-          <div className="max-w-[34rem]">
-            <p className="mb-5 inline-flex items-center gap-2.5 text-sm font-semibold tracking-wide text-champagne">
-              <LuGift aria-hidden="true" className="size-5" />
+        <div className="christmas-hero__inner mx-auto grid max-w-7xl items-center gap-7 px-6 py-9 sm:py-14 md:px-8 lg:gap-10 lg:py-18">
+          <div className="relative z-2 min-w-0">
+            <p className="mb-5 inline-flex items-center gap-2.5 text-sm font-semibold tracking-wide">
+              <LuGift aria-hidden="true" className="size-5 shrink-0" />
               Tous nos dispositifs en promotion
             </p>
 
@@ -91,7 +72,7 @@ export default function ChristmasOffer() {
               Roulez l’esprit <em>tranquille.</em>
             </h1>
 
-            <p className="mt-5 max-w-[28rem] text-base/7 text-red-100 sm:text-lg/8">
+            <p className="mt-5 max-w-[28rem] text-base/7 text-white sm:text-lg/8">
               Suivez vos véhicules en temps réel et renforcez leur sécurité.
               Équipez votre voiture ou votre flotte aux tarifs de Noël.
             </p>
@@ -100,37 +81,39 @@ export default function ChristmasOffer() {
               <Link
                 to={christmasQuoteUrl}
                 aria-label="Demander mon devis de Noël"
-                className="inline-flex min-h-12 items-center justify-center rounded-lg bg-champagne px-4 py-3 text-sm font-bold text-red-950 transition-colors hover:bg-champagne-light focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-champagne sm:px-6 sm:text-base"
+                className="responsive-action inline-flex min-h-12 items-center justify-center rounded-lg bg-white px-4 py-3 text-sm font-bold text-hesabu transition-colors hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:px-6 sm:text-base"
               >
                 <span className="sm:hidden">Devis de Noël</span>
                 <span className="hidden sm:inline">Demander mon devis de Noël</span>
               </Link>
               <a
                 href="#equipements-noel"
-                className="inline-flex min-h-12 items-center justify-center rounded-lg border border-white/45 bg-red-950/25 px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-white/12 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:px-6 sm:text-base"
+                className="responsive-action inline-flex min-h-12 items-center justify-center rounded-lg border border-white px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-white hover:text-hesabu focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:px-6 sm:text-base"
               >
                 Voir les équipements
               </a>
             </div>
           </div>
-        </div>
 
-        <button
-          type="button"
-          className="christmas-snow__control"
-          onClick={() => setSnowPaused((previous) => !previous)}
-          title={snowAction}
-          aria-label={snowAction}
-        >
-          {snowPaused ? <LuPlay aria-hidden="true" /> : <LuPause aria-hidden="true" />}
-        </button>
+          <div className="media-frame aspect-[3/2] min-w-0 rounded-2xl border border-white/65">
+            <img
+              src={christmasPhoto}
+              alt=""
+              width="1280"
+              height="853"
+              fetchPriority="high"
+              decoding="async"
+              className="size-full object-cover object-center"
+            />
+          </div>
+        </div>
       </section>
 
       <section
         id="equipements-noel"
         aria-labelledby="christmas-equipment-title"
         tabIndex={-1}
-        className="scroll-mt-32 border-b border-red-100 bg-red-50/55"
+        className="scroll-mt-32 border-b border-gray-200 bg-gray-50"
       >
         <div className="mx-auto max-w-7xl px-6 py-11 sm:py-14 md:px-8">
           <h2
@@ -148,9 +131,9 @@ export default function ChristmasOffer() {
               <li key={id}>
                 <Link
                   to={`${christmasQuoteUrl}&equipement=${id}`}
-                  className="group block h-full rounded-xl border border-red-100 bg-white p-4 transition-colors hover:border-red-400 hover:bg-red-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-red-700 sm:p-5"
+                  className="responsive-card group block h-full rounded-xl border border-gray-200 bg-white p-4 hover:border-hesabu focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-hesabu sm:p-5"
                 >
-                  <span className="mb-3 inline-flex size-10 items-center justify-center rounded-lg bg-red-50 text-red-700 transition-colors group-hover:bg-red-700 group-hover:text-white">
+                  <span className="mb-3 inline-flex size-10 items-center justify-center rounded-lg bg-gray-50 text-hesabu transition-colors group-hover:bg-hesabu group-hover:text-white">
                     <Icon aria-hidden="true" className="size-5" />
                   </span>
                   <h3 className="text-base/5 font-bold text-gray-950 sm:text-lg/6">{name}</h3>

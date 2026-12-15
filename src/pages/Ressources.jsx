@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { LuVideo } from "react-icons/lu";
 
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
@@ -26,7 +27,7 @@ function Ressources() {
     <>
       <SEO
         title="Guides GPS et Gestion de Flotte à Kinshasa et en RDC | HESABU"
-        description="Découvrez les guides et conseils HESABU sur le GPS, la géolocalisation, la gestion de flotte, le contrôle du carburant, la sécurité automobile, la télématique et l’IoT à Kinshasa et en RDC."
+        description="Retrouvez les guides HESABU sur le suivi GPS, la gestion de flotte, le carburant et la vidéosurveillance embarquée à Kinshasa et en RDC."
         keywords="GPS Kinshasa, GPS RDC, gestion de flotte Kinshasa, gestion de flotte RDC, géolocalisation véhicule, contrôle carburant flotte, sécurité anti-vol véhicule, télématique RDC, IoT RDC, HESABU"
         image="https://hesabudrc.com/hesabusend.png"
         url="https://hesabudrc.com/ressources"
@@ -40,10 +41,7 @@ function Ressources() {
 
         <section
           className="
-            bg-gradient-to-br
-            from-red-700
-            via-red-600
-            to-black
+            bg-hesabu
             text-white
             py-16
             md:py-24
@@ -52,7 +50,7 @@ function Ressources() {
         >
           <div className="max-w-7xl mx-auto px-6 md:px-8 text-center">
 
-            <span className="uppercase tracking-[5px] text-red-100 font-semibold">
+            <span className="uppercase tracking-[5px] text-white font-semibold">
               HESABU RESSOURCES
             </span>
 
@@ -75,14 +73,14 @@ function Ressources() {
               à Kinshasa et en RDC
             </h1>
 
-            <p className="text-xl text-red-100 max-w-4xl mx-auto leading-8">
+            <p className="text-xl text-white max-w-4xl mx-auto leading-8">
               Découvrez les guides, conseils et analyses de HESABU pour mieux
               comprendre la géolocalisation GPS, la gestion intelligente de
               flotte, la télématique, le contrôle du carburant, la sécurité
-              automobile et les technologies IoT.
+              automobile, la vidéo embarquée et les technologies IoT.
             </p>
 
-            <p className="text-lg text-red-100 max-w-4xl mx-auto leading-8 mt-5">
+            <p className="text-lg text-white max-w-4xl mx-auto leading-8 mt-5">
               Nos ressources s’adressent aux entreprises, gestionnaires de
               flotte, transporteurs et particuliers à Kinshasa et partout en
               République Démocratique du Congo.
@@ -110,7 +108,7 @@ function Ressources() {
 
             <div className="text-center mb-16">
 
-              <span className="text-red-700 uppercase font-bold tracking-[4px]">
+              <span className="text-hesabu uppercase font-bold tracking-[4px]">
                 Nos expertises
               </span>
 
@@ -145,7 +143,7 @@ function Ressources() {
                   hover:shadow-2xl
                   focus:outline-none
                   focus:ring-4
-                  focus:ring-red-300
+                  focus:ring-hesabu
                   transition
                   duration-300
                 "
@@ -157,7 +155,7 @@ function Ressources() {
                   🚚
                 </div>
 
-                <h3 className="text-2xl font-bold mb-4 group-hover:text-red-700 transition">
+                <h3 className="text-2xl font-bold mb-4 group-hover:text-hesabu transition">
                   Gestion de flotte
                 </h3>
 
@@ -167,7 +165,7 @@ function Ressources() {
                   flotte grâce au GPS et à la télématique.
                 </p>
 
-                <span className="inline-block mt-6 text-red-700 font-semibold">
+                <span className="inline-block mt-6 text-hesabu font-semibold">
                   Lire le guide →
                 </span>
               </Link>
@@ -186,7 +184,7 @@ function Ressources() {
                   hover:shadow-2xl
                   focus:outline-none
                   focus:ring-4
-                  focus:ring-red-300
+                  focus:ring-hesabu
                   transition
                   duration-300
                 "
@@ -198,7 +196,7 @@ function Ressources() {
                   ⛽
                 </div>
 
-                <h3 className="text-2xl font-bold mb-4 group-hover:text-red-700 transition">
+                <h3 className="text-2xl font-bold mb-4 group-hover:text-hesabu transition">
                   Suivi et contrôle du carburant
                 </h3>
 
@@ -208,7 +206,7 @@ function Ressources() {
                   de votre flotte.
                 </p>
 
-                <span className="inline-block mt-6 text-red-700 font-semibold">
+                <span className="inline-block mt-6 text-hesabu font-semibold">
                   Lire le guide →
                 </span>
               </Link>
@@ -227,7 +225,7 @@ function Ressources() {
                   hover:shadow-2xl
                   focus:outline-none
                   focus:ring-4
-                  focus:ring-red-300
+                  focus:ring-hesabu
                   transition
                   duration-300
                 "
@@ -239,7 +237,7 @@ function Ressources() {
                   🛡️
                 </div>
 
-                <h3 className="text-2xl font-bold mb-4 group-hover:text-red-700 transition">
+                <h3 className="text-2xl font-bold mb-4 group-hover:text-hesabu transition">
                   Sécurité des véhicules
                 </h3>
 
@@ -249,7 +247,7 @@ function Ressources() {
                   protéger vos véhicules et vos actifs.
                 </p>
 
-                <span className="inline-block mt-6 text-red-700 font-semibold">
+                <span className="inline-block mt-6 text-hesabu font-semibold">
                   Lire le guide →
                 </span>
               </Link>
@@ -268,7 +266,7 @@ function Ressources() {
                   hover:shadow-2xl
                   focus:outline-none
                   focus:ring-4
-                  focus:ring-red-300
+                  focus:ring-hesabu
                   transition
                   duration-300
                 "
@@ -280,7 +278,7 @@ function Ressources() {
                   📡
                 </div>
 
-                <h3 className="text-2xl font-bold mb-4 group-hover:text-red-700 transition">
+                <h3 className="text-2xl font-bold mb-4 group-hover:text-hesabu transition">
                   IoT et télématique
                 </h3>
 
@@ -290,7 +288,7 @@ function Ressources() {
                   et la gestion des opérations.
                 </p>
 
-                <span className="inline-block mt-6 text-red-700 font-semibold">
+                <span className="inline-block mt-6 text-hesabu font-semibold">
                   Lire le guide →
                 </span>
               </Link>
@@ -318,7 +316,7 @@ function Ressources() {
 
             <div className="text-center mb-16">
 
-              <span className="uppercase tracking-[4px] text-red-700 font-semibold">
+              <span className="uppercase tracking-[4px] text-hesabu font-semibold">
                 Explorer
               </span>
 
@@ -374,6 +372,13 @@ function Ressources() {
                 to="/ressources/iot-gestion-flotte"
               />
 
+              <CategoryCard
+                icon={<LuVideo className="size-8" />}
+                title="Vidéosurveillance embarquée"
+                description="Découvrez comment une caméra à double objectif filme la route et l’habitacle et comment consulter la vidéo en direct."
+                to="/ressources/securite-anti-vol#videosurveillance-embarquee"
+              />
+
             </div>
 
           </div>
@@ -389,7 +394,7 @@ function Ressources() {
 
             <div className="text-center mb-16">
 
-              <span className="uppercase tracking-[4px] text-red-700 font-semibold">
+              <span className="uppercase tracking-[4px] text-hesabu font-semibold">
                 Conseils & Guides
               </span>
 
@@ -463,7 +468,7 @@ function Ressources() {
         {/* CTA */}
 
         <section
-          className="bg-gradient-to-r from-red-700 to-black text-white py-24"
+          className="bg-hesabu text-white py-24"
           aria-labelledby="ressources-cta-title"
         >
           <div className="max-w-5xl mx-auto text-center px-6">
@@ -475,12 +480,12 @@ function Ressources() {
               Besoin d’une solution GPS pour votre activité ?
             </h2>
 
-            <p className="text-xl text-red-100 mb-4 leading-8">
+            <p className="text-xl text-white mb-4 leading-8">
               Nos équipes vous accompagnent dans le choix d’une solution GPS,
               télématique ou de gestion de flotte adaptée à vos besoins.
             </p>
 
-            <p className="text-lg text-red-100 mb-10 leading-8">
+            <p className="text-lg text-white mb-10 leading-8">
               HESABU intervient auprès des entreprises, institutions,
               transporteurs et particuliers à Kinshasa et en RDC.
             </p>
@@ -490,7 +495,7 @@ function Ressources() {
               className="
                 inline-block
                 bg-white
-                text-red-700
+                text-hesabu
                 px-10
                 py-4
                 rounded-xl
@@ -500,7 +505,7 @@ function Ressources() {
                 hover:scale-105
                 focus:outline-none
                 focus:ring-4
-                focus:ring-red-300
+                focus:ring-hesabu
                 transition
                 duration-300
               "

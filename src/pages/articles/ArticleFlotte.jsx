@@ -71,10 +71,7 @@ function ArticleFlotte() {
 
         <section
           className="
-            bg-gradient-to-br
-            from-red-700
-            via-red-600
-            to-black
+            bg-hesabu
             text-white
             py-20
             md:py-24
@@ -83,7 +80,7 @@ function ArticleFlotte() {
         >
           <div className="max-w-5xl mx-auto px-6 text-center">
 
-            <span className="uppercase tracking-[4px] text-red-200 font-semibold">
+            <span className="uppercase tracking-[4px] text-white font-semibold">
               Guide Gestion de Flotte • HESABU
             </span>
 
@@ -105,7 +102,7 @@ function ArticleFlotte() {
               mieux piloter vos véhicules
             </h1>
 
-            <p className="text-lg md:text-xl text-red-100 mt-8 leading-8 max-w-4xl mx-auto">
+            <p className="text-lg md:text-xl text-white mt-8 leading-8 max-w-4xl mx-auto">
               Découvrez comment le GPS, la télématique et les données
               de suivi peuvent aider les entreprises à mieux organiser
               leurs véhicules, contrôler leurs opérations et améliorer
@@ -123,11 +120,14 @@ function ArticleFlotte() {
 
           <div className="max-w-5xl mx-auto px-6">
 
-            <img
-              src={flotte}
-              alt="Gestion de flotte automobile par GPS à Kinshasa et en RDC"
-              className="rounded-3xl shadow-2xl w-full"
-            />
+            <div className="media-frame rounded-3xl shadow-2xl">
+              <img
+                src={flotte}
+                alt="Gestion de flotte automobile par GPS à Kinshasa et en RDC"
+                className="h-auto w-full"
+                decoding="async"
+              />
+            </div>
 
           </div>
 
@@ -332,9 +332,9 @@ function ArticleFlotte() {
 
             <div className="grid md:grid-cols-2 gap-8 mb-12">
 
-              <article className="bg-red-50 rounded-2xl p-6">
+              <article className="bg-gray-50 rounded-2xl p-6">
 
-                <h3 className="text-2xl font-bold text-red-700 mb-3">
+                <h3 className="text-2xl font-bold text-hesabu mb-3">
                   Suivi des déplacements
                 </h3>
 
@@ -345,9 +345,9 @@ function ArticleFlotte() {
 
               </article>
 
-              <article className="bg-red-50 rounded-2xl p-6">
+              <article className="bg-gray-50 rounded-2xl p-6">
 
-                <h3 className="text-2xl font-bold text-red-700 mb-3">
+                <h3 className="text-2xl font-bold text-hesabu mb-3">
                   Analyse des arrêts
                 </h3>
 
@@ -358,9 +358,9 @@ function ArticleFlotte() {
 
               </article>
 
-              <article className="bg-red-50 rounded-2xl p-6">
+              <article className="bg-gray-50 rounded-2xl p-6">
 
-                <h3 className="text-2xl font-bold text-red-700 mb-3">
+                <h3 className="text-2xl font-bold text-hesabu mb-3">
                   Suivi des distances
                 </h3>
 
@@ -371,9 +371,9 @@ function ArticleFlotte() {
 
               </article>
 
-              <article className="bg-red-50 rounded-2xl p-6">
+              <article className="bg-gray-50 rounded-2xl p-6">
 
-                <h3 className="text-2xl font-bold text-red-700 mb-3">
+                <h3 className="text-2xl font-bold text-hesabu mb-3">
                   Analyse des alertes
                 </h3>
 
@@ -456,35 +456,35 @@ function ArticleFlotte() {
 
                 <Link
                   to="/solutions"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Découvrir nos solutions de gestion de flotte
                 </Link>
 
                 <Link
                   to="/services"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Découvrir nos services GPS à Kinshasa et en RDC
                 </Link>
 
                 <Link
                   to="/ressources/gps-professionnel"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Lire notre guide sur le GPS professionnel
                 </Link>
 
                 <Link
                   to="/ressources/reduire-couts-gps-sonde-carburant"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Découvrir comment mieux contrôler le carburant
                 </Link>
 
                 <Link
                   to="/ressources/securite-anti-vol"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Découvrir les solutions GPS pour la sécurité des véhicules
                 </Link>
@@ -497,13 +497,13 @@ function ArticleFlotte() {
             {/* CTA */}
             {/* ================================= */}
 
-            <div className="bg-gradient-to-r from-red-600 to-red-700 rounded-3xl p-8 md:p-10 text-center text-white">
+            <div className="bg-hesabu rounded-3xl p-8 md:p-10 text-center text-white">
 
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
                 Besoin d’améliorer la gestion de votre flotte ?
               </h2>
 
-              <p className="text-lg md:text-xl text-red-100 mb-8 leading-8">
+              <p className="text-lg md:text-xl text-white mb-8 leading-8">
                 HESABU vous accompagne dans la mise en place d’une solution
                 GPS et de gestion de flotte adaptée à vos véhicules,
                 à votre activité et à vos besoins à Kinshasa et en RDC.
@@ -514,7 +514,7 @@ function ArticleFlotte() {
                 className="
                   inline-block
                   bg-white
-                  text-red-700
+                  text-hesabu
                   px-8
                   py-4
                   rounded-xl

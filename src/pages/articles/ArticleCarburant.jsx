@@ -71,10 +71,7 @@ function ArticleCarburant() {
 
         <section
           className="
-            bg-gradient-to-br
-            from-red-700
-            via-red-600
-            to-black
+            bg-hesabu
             text-white
             py-20
             md:py-24
@@ -83,7 +80,7 @@ function ArticleCarburant() {
         >
           <div className="max-w-5xl mx-auto px-6 text-center">
 
-            <span className="uppercase tracking-[4px] text-red-200 font-semibold">
+            <span className="uppercase tracking-[4px] text-white font-semibold">
               Guide Carburant • HESABU
             </span>
 
@@ -105,7 +102,7 @@ function ArticleCarburant() {
               GPS et Sonde Carburant
             </h1>
 
-            <p className="text-lg md:text-xl text-red-100 mt-8 leading-8 max-w-4xl mx-auto">
+            <p className="text-lg md:text-xl text-white mt-8 leading-8 max-w-4xl mx-auto">
               Découvrez comment les solutions GPS et de suivi du carburant
               peuvent aider les entreprises à mieux comprendre leur
               consommation, détecter certaines anomalies et améliorer
@@ -123,11 +120,14 @@ function ArticleCarburant() {
 
           <div className="max-w-5xl mx-auto px-6">
 
-            <img
-              src={carburant}
-              alt="Suivi GPS et contrôle du carburant pour flotte à Kinshasa et en RDC"
-              className="rounded-3xl shadow-2xl w-full"
-            />
+            <div className="media-frame rounded-3xl shadow-2xl">
+              <img
+                src={carburant}
+                alt="Suivi GPS et contrôle du carburant pour flotte à Kinshasa et en RDC"
+                className="h-auto w-full"
+                decoding="async"
+              />
+            </div>
 
           </div>
 
@@ -303,9 +303,9 @@ function ArticleCarburant() {
 
             <div className="grid md:grid-cols-2 gap-8 mb-12">
 
-              <article className="bg-red-50 rounded-2xl p-6">
+              <article className="bg-gray-50 rounded-2xl p-6">
 
-                <h3 className="text-2xl font-bold text-red-700 mb-3">
+                <h3 className="text-2xl font-bold text-hesabu mb-3">
                   Meilleure visibilité des dépenses
                 </h3>
 
@@ -316,9 +316,9 @@ function ArticleCarburant() {
 
               </article>
 
-              <article className="bg-red-50 rounded-2xl p-6">
+              <article className="bg-gray-50 rounded-2xl p-6">
 
-                <h3 className="text-2xl font-bold text-red-700 mb-3">
+                <h3 className="text-2xl font-bold text-hesabu mb-3">
                   Détection des anomalies
                 </h3>
 
@@ -329,9 +329,9 @@ function ArticleCarburant() {
 
               </article>
 
-              <article className="bg-red-50 rounded-2xl p-6">
+              <article className="bg-gray-50 rounded-2xl p-6">
 
-                <h3 className="text-2xl font-bold text-red-700 mb-3">
+                <h3 className="text-2xl font-bold text-hesabu mb-3">
                   Optimisation des trajets
                 </h3>
 
@@ -342,9 +342,9 @@ function ArticleCarburant() {
 
               </article>
 
-              <article className="bg-red-50 rounded-2xl p-6">
+              <article className="bg-gray-50 rounded-2xl p-6">
 
-                <h3 className="text-2xl font-bold text-red-700 mb-3">
+                <h3 className="text-2xl font-bold text-hesabu mb-3">
                   Rapports de suivi
                 </h3>
 
@@ -426,28 +426,28 @@ function ArticleCarburant() {
 
                 <Link
                   to="/services"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Découvrir nos services GPS et télématiques
                 </Link>
 
                 <Link
                   to="/solutions"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Découvrir nos solutions de gestion de flotte
                 </Link>
 
                 <Link
                   to="/ressources/gps-professionnel"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Lire notre guide sur le GPS professionnel
                 </Link>
 
                 <Link
                   to="/ressources/gestion-flotte"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Lire notre guide sur la gestion de flotte
                 </Link>
@@ -460,13 +460,13 @@ function ArticleCarburant() {
             {/* CTA */}
             {/* ================================= */}
 
-            <div className="bg-gradient-to-r from-red-600 to-red-700 rounded-3xl p-8 md:p-10 text-center text-white">
+            <div className="bg-hesabu rounded-3xl p-8 md:p-10 text-center text-white">
 
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
                 Besoin de mieux contrôler le carburant de votre flotte ?
               </h2>
 
-              <p className="text-lg md:text-xl text-red-100 mb-8 leading-8">
+              <p className="text-lg md:text-xl text-white mb-8 leading-8">
                 HESABU vous accompagne dans le choix d’une solution GPS
                 et de suivi carburant adaptée à vos véhicules, à votre
                 activité et à vos besoins à Kinshasa et en RDC.
@@ -477,7 +477,7 @@ function ArticleCarburant() {
                 className="
                   inline-block
                   bg-white
-                  text-red-700
+                  text-hesabu
                   px-8
                   py-4
                   rounded-xl

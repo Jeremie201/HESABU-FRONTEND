@@ -70,10 +70,7 @@ function ArticleGPS() {
 
         <section
           className="
-            bg-gradient-to-br
-            from-red-700
-            via-red-600
-            to-black
+            bg-hesabu
             text-white
             py-20
             md:py-24
@@ -82,7 +79,7 @@ function ArticleGPS() {
         >
           <div className="max-w-5xl mx-auto px-6 text-center">
 
-            <span className="uppercase tracking-[4px] text-red-200 font-semibold">
+            <span className="uppercase tracking-[4px] text-white font-semibold">
               Guide GPS • HESABU
             </span>
 
@@ -104,7 +101,7 @@ function ArticleGPS() {
               pourquoi l’installer ?
             </h1>
 
-            <p className="text-lg md:text-xl text-red-100 mt-8 leading-8 max-w-4xl mx-auto">
+            <p className="text-lg md:text-xl text-white mt-8 leading-8 max-w-4xl mx-auto">
               Découvrez comment la géolocalisation GPS permet aux
               entreprises, institutions et gestionnaires de flotte
               de suivre leurs véhicules en temps réel, renforcer
@@ -122,11 +119,14 @@ function ArticleGPS() {
 
           <div className="max-w-5xl mx-auto px-6">
 
-            <img
-              src={gps}
-              alt="GPS professionnel pour véhicules et gestion de flotte à Kinshasa en RDC"
-              className="rounded-3xl shadow-2xl w-full"
-            />
+            <div className="media-frame rounded-3xl shadow-2xl">
+              <img
+                src={gps}
+                alt="GPS professionnel pour véhicules et gestion de flotte à Kinshasa en RDC"
+                className="h-auto w-full"
+                decoding="async"
+              />
+            </div>
 
           </div>
 
@@ -357,21 +357,21 @@ function ArticleGPS() {
 
                 <Link
                   to="/services"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Découvrir nos services GPS à Kinshasa et en RDC
                 </Link>
 
                 <Link
                   to="/solutions"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Découvrir nos solutions de gestion de flotte
                 </Link>
 
                 <Link
                   to="/ressources/gestion-flotte"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Lire notre guide sur la gestion de flotte
                 </Link>
@@ -384,13 +384,13 @@ function ArticleGPS() {
             {/* CTA */}
             {/* ================================= */}
 
-            <div className="bg-gradient-to-r from-red-600 to-red-700 rounded-3xl p-8 md:p-10 text-center text-white">
+            <div className="bg-hesabu rounded-3xl p-8 md:p-10 text-center text-white">
 
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
                 Besoin d’un GPS professionnel pour vos véhicules ?
               </h2>
 
-              <p className="text-lg md:text-xl text-red-100 mb-8 leading-8">
+              <p className="text-lg md:text-xl text-white mb-8 leading-8">
                 HESABU vous accompagne dans le choix d’une solution GPS
                 adaptée à votre activité, à votre flotte et à vos besoins
                 à Kinshasa et en RDC.
@@ -401,7 +401,7 @@ function ArticleGPS() {
                 className="
                   inline-block
                   bg-white
-                  text-red-700
+                  text-hesabu
                   px-8
                   py-4
                   rounded-xl
