@@ -233,7 +233,7 @@ export default function TemporaryAds() {
           rounded-2xl
           border
           border-white/30
-          bg-[#E30613]
+          bg-red-700
           shadow-[0_0_35px_rgba(255,255,255,0.75)]
         "
       >
@@ -298,7 +298,7 @@ export default function TemporaryAds() {
             text-white
             transition
             hover:bg-white
-            hover:text-[#E30613]
+            hover:text-red-700
             focus:outline-none
             focus:ring-2
             focus:ring-white
@@ -454,7 +454,7 @@ export default function TemporaryAds() {
                       bg-white
                       px-2
                       text-center
-                      text-[#E30613]
+                      text-red-700
                       shadow-sm
                       sm:h-11
                       sm:min-w-[48px]
@@ -487,7 +487,7 @@ export default function TemporaryAds() {
                       bg-white
                       px-2
                       text-center
-                      text-[#E30613]
+                      text-red-700
                       shadow-sm
                       sm:h-11
                       sm:min-w-[48px]
@@ -522,7 +522,7 @@ export default function TemporaryAds() {
                       bg-white
                       px-2
                       text-center
-                      text-[#E30613]
+                      text-red-700
                       shadow-sm
                       sm:h-11
                       sm:min-w-[55px]
@@ -557,7 +557,7 @@ export default function TemporaryAds() {
                       bg-white
                       px-2
                       text-center
-                      text-[#E30613]
+                      text-red-700
                       shadow-sm
                       sm:h-11
                       sm:min-w-[48px]
@@ -607,7 +607,7 @@ export default function TemporaryAds() {
                 py-3.5
                 text-sm
                 font-extrabold
-                text-[#E30613]
+                text-red-700
                 shadow-lg
                 transition-all
                 duration-200
@@ -669,7 +669,7 @@ export default function TemporaryAds() {
               text-white
               transition
               hover:bg-white
-              hover:text-[#E30613]
+              hover:text-red-700
               focus:outline-none
               focus:ring-2
               focus:ring-white
@@ -732,7 +732,7 @@ export default function TemporaryAds() {
               text-white
               transition
               hover:bg-white
-              hover:text-[#E30613]
+              hover:text-red-700
               focus:outline-none
               focus:ring-2
               focus:ring-white

@@ -1,5 +1,7 @@
 import { Link } from "react-router-dom";
-import logo from "../assets/hero.webp";
+import { LuGlobe, LuMail, LuMapPin, LuPhone } from "react-icons/lu";
+
+import BrandLogo from "./BrandLogo";
 
 function Footer() {
   return (
@@ -21,38 +23,11 @@ function Footer() {
 
           <div>
 
-            <Link
-              to="/"
-              aria-label="HESABU SARLU - Accueil"
-              className="
-                inline-block
-                focus:outline-none
-                focus:ring-2
-                focus:ring-red-300
-                rounded-xl
-              "
-            >
-              <img
-                src={logo}
-                alt="HESABU SARLU"
-                className="
-                  h-16
-                  md:h-20
-                  mb-4
-                  mx-auto
-                  md:mx-0
-                  w-auto
-                "
-              />
-            </Link>
+            <BrandLogo className="mb-4 bg-white" />
 
             <p className="text-gray-300 leading-7">
-              HESABU SARLU accompagne les entreprises,
-              institutions et particuliers grâce à des
-              solutions GPS, IoT et télématiques
-              permettant d'améliorer la sécurité,
-              la gestion de flotte et la performance
-              opérationnelle.
+              HESABU SARLU accompagne entreprises, institutions et particuliers
+              à Kinshasa et en RDC avec des solutions GPS, IoT et télématiques.
             </p>
 
           </div>
@@ -188,39 +163,33 @@ function Footer() {
           <div>
 
             <h3 className="text-xl font-bold mb-5 text-red-400">
-              Nos Services
+              Nos services
             </h3>
 
             <ul className="space-y-3 text-gray-300">
 
               <li>
-                <span aria-hidden="true">📍 </span>
                 Géolocalisation GPS
               </li>
 
               <li>
-                <span aria-hidden="true">🚚 </span>
                 Gestion de flotte
               </li>
 
               <li>
-                <span aria-hidden="true">🔒 </span>
-                Sécurité anti-vol
+                Sécurité antivol
               </li>
 
               <li>
-                <span aria-hidden="true">⛽ </span>
-                Monitoring carburant
+                Suivi du carburant
               </li>
 
               <li>
-                <span aria-hidden="true">📊 </span>
-                Rapports & télématique
+                Rapports et télématique
               </li>
 
               <li>
-                <span aria-hidden="true">🛠️ </span>
-                Maintenance & support
+                Maintenance et assistance
               </li>
 
             </ul>
@@ -237,15 +206,15 @@ function Footer() {
 
             <address className="not-italic space-y-3 text-gray-300">
 
-              <p>
-                <span aria-hidden="true">📍 </span>
+              <p className="flex items-start gap-2.5">
+                <LuMapPin aria-hidden="true" className="mt-1 size-4 shrink-0 text-red-400" />
                 Boulevard du 30 Juin,
                 Anciennes Galeries Présidentielles,
                 06B1-29, Kinshasa Gombe
               </p>
 
-              <p>
-                <span aria-hidden="true">📞 </span>
+              <p className="flex items-center gap-2.5">
+                <LuPhone aria-hidden="true" className="size-4 shrink-0 text-red-400" />
 
                 <a
                   href="tel:+243839573532"
@@ -262,8 +231,8 @@ function Footer() {
                 </a>
               </p>
 
-              <p>
-                <span aria-hidden="true">✉️ </span>
+              <p className="flex items-center gap-2.5">
+                <LuMail aria-hidden="true" className="size-4 shrink-0 text-red-400" />
 
                 <a
                   href="mailto:iot@hesaburdc.com"
@@ -281,8 +250,8 @@ function Footer() {
                 </a>
               </p>
 
-              <p>
-                <span aria-hidden="true">🌐 </span>
+              <p className="flex items-center gap-2.5">
+                <LuGlobe aria-hidden="true" className="size-4 shrink-0 text-red-400" />
 
                 <a
                   href="https://hesabudrc.com/"
