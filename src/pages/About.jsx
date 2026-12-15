@@ -2,6 +2,7 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import mapBg from "../assets/map-bg.webp";
 import SEO from "../components/SEO";
+import { Link } from "react-router-dom";
 
 function About() {
   return (
@@ -20,10 +21,7 @@ function About() {
         {/* Hero */}
         <section
           className="
-            bg-gradient-to-br
-            from-red-700
-            via-red-600
-            to-black
+            bg-hesabu
             text-white
             py-16
             md:py-24
@@ -31,7 +29,7 @@ function About() {
           aria-labelledby="about-title"
         >
           <div className="max-w-7xl mx-auto px-6 md:px-8 text-center">
-            <span className="uppercase tracking-[4px] font-semibold text-red-200">
+            <span className="uppercase tracking-[4px] font-semibold text-white">
               À propos de HESABU
             </span>
 
@@ -186,7 +184,7 @@ function About() {
         >
           <div className="max-w-7xl mx-auto px-6 md:px-8">
             <div className="text-center mb-16">
-              <span className="text-red-600 uppercase font-bold tracking-[4px]">
+              <span className="text-hesabu uppercase font-bold tracking-[4px]">
                 Notre expertise
               </span>
 
@@ -261,9 +259,16 @@ function About() {
                 </h3>
 
                 <p className="text-gray-700 leading-7">
-                  Géolocalisation, alertes et outils de surveillance
-                  pour renforcer la protection des véhicules.
+                  Géolocalisation, alertes et vidéosurveillance embarquée avec
+                  des caméras à double objectif pour visualiser la route et
+                  l’intérieur du véhicule.
                 </p>
+                <Link
+                  to="/solutions#videosurveillance-embarquee"
+                  className="mt-4 inline-block font-semibold text-hesabu underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-hesabu"
+                >
+                  Découvrir la solution caméra
+                </Link>
               </article>
             </div>
           </div>
@@ -366,7 +371,7 @@ function About() {
           aria-labelledby="local-title"
         >
           <div className="max-w-5xl mx-auto px-6 md:px-8 text-center">
-            <span className="text-red-600 uppercase font-bold tracking-[4px]">
+            <span className="text-hesabu uppercase font-bold tracking-[4px]">
               Kinshasa • RDC
             </span>
 
@@ -389,7 +394,7 @@ function About() {
         </section>
 
         <section
-          className="py-24 bg-red-700 text-white"
+          className="py-24 bg-hesabu text-white"
           aria-label="Technologies et services HESABU"
         >
           <div className="max-w-7xl mx-auto px-8">

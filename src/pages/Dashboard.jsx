@@ -18,7 +18,7 @@ function Dashboard() {
         <div className="max-w-7xl mx-auto">
 
           <div className="mb-10">
-            <span className="text-red-700 uppercase font-bold tracking-[4px]">
+            <span className="text-hesabu uppercase font-bold tracking-[4px]">
               HESABU SARLU
             </span>
 
@@ -48,7 +48,7 @@ function Dashboard() {
               </h2>
 
               <p
-                className="text-4xl mt-4 font-bold text-red-700"
+                className="text-4xl mt-4 font-bold text-hesabu"
                 aria-label="0 contact"
               >
                 0
@@ -67,7 +67,7 @@ function Dashboard() {
               </h2>
 
               <p
-                className="text-4xl mt-4 font-bold text-red-700"
+                className="text-4xl mt-4 font-bold text-hesabu"
                 aria-label="0 devis"
               >
                 0
@@ -86,7 +86,7 @@ function Dashboard() {
               </h2>
 
               <p
-                className="text-4xl mt-4 font-bold text-red-700"
+                className="text-4xl mt-4 font-bold text-hesabu"
                 aria-label="1 utilisateur"
               >
                 1

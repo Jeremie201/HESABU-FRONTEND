@@ -8,9 +8,9 @@ import mapBg from "../assets/map-bg.webp";
 import {
   christmasOfferId,
   christmasOfferLastDay,
-  christmasServices,
   isChristmasOfferActive,
 } from "../data/christmasOffer";
+import { cameraEquipmentId, quoteServices } from "../data/equipment";
 
 function DevisSection() {
   const [loading, setLoading] = useState(false);
@@ -18,8 +18,11 @@ function DevisSection() {
   const christmasOfferActive = isChristmasOfferActive();
   const isChristmasQuote =
     christmasOfferActive && searchParams.get("offre") === christmasOfferId;
-  const preselectedService = isChristmasQuote
-    ? christmasServices.get(searchParams.get("equipement")) ?? ""
+  const equipmentId = searchParams.get("equipement");
+  const isCameraQuote = equipmentId === cameraEquipmentId && !searchParams.has("offre");
+  const showServiceFirst = isChristmasQuote || isCameraQuote;
+  const preselectedService = showServiceFirst
+    ? quoteServices.get(equipmentId) ?? ""
     : "";
 
   const [form, setForm] = useState({
@@ -88,7 +91,7 @@ function DevisSection() {
   };
 
   const serviceField = (
-    <div className={isChristmasQuote ? "md:col-span-2" : undefined}>
+    <div className={showServiceFirst ? "md:col-span-2" : undefined}>
       <label
         htmlFor="service"
         className="block font-semibold text-gray-800 mb-2"
@@ -112,8 +115,8 @@ function DevisSection() {
           text-gray-900
           focus:outline-none
           focus:ring-4
-          focus:ring-red-300
-          focus:border-red-700
+          focus:ring-hesabu
+          focus:border-hesabu
         "
         required
       >
@@ -121,7 +124,7 @@ function DevisSection() {
           Choisir une solution
         </option>
 
-        <option value={christmasServices.get("gps")}>
+        <option value={quoteServices.get("gps")}>
           Module GPS
         </option>
 
@@ -137,15 +140,15 @@ function DevisSection() {
           Dispositif de détection de niveau de carburant
         </option>
 
-        <option value={christmasServices.get("carburant")}>
+        <option value={quoteServices.get("carburant")}>
           Gestion du carburant et GPS
         </option>
 
-        <option value={christmasServices.get("coupure")}>
+        <option value={quoteServices.get("coupure")}>
           Relais de coupure à distance
         </option>
 
-        <option value={christmasServices.get("camera")}>
+        <option value={quoteServices.get(cameraEquipmentId)}>
           Caméra à double objectif
         </option>
 
@@ -158,8 +161,8 @@ function DevisSection() {
 
   return (
     <section
-      className={`relative overflow-hidden ${isChristmasQuote ? "bg-red-50/80 py-9 md:py-14" : "py-20 md:py-24"}`}
-      style={isChristmasQuote ? undefined : {
+      className={`relative overflow-hidden ${showServiceFirst ? "bg-gray-50 py-9 md:py-14" : "py-20 md:py-24"}`}
+      style={showServiceFirst ? undefined : {
         backgroundImage: `url(${mapBg})`,
         backgroundSize: "cover",
         backgroundPosition: "center",
@@ -167,7 +170,7 @@ function DevisSection() {
       }}
       aria-labelledby="devis-title"
     >
-      {!isChristmasQuote && (
+      {!showServiceFirst && (
         <div className="absolute inset-0 bg-white/80 backdrop-blur-[1px]" aria-hidden="true" />
       )}
 
@@ -175,15 +178,15 @@ function DevisSection() {
 
         {/* TITRE PRINCIPAL */}
 
-        <div className={`text-center ${isChristmasQuote ? "mb-8" : "mb-14"}`}>
+        <div className={`text-center ${showServiceFirst ? "mb-8" : "mb-14"}`}>
 
           {isChristmasQuote ? (
-            <p className="inline-flex items-center gap-2 rounded-full border border-red-200 bg-white px-3.5 py-2 text-sm font-semibold text-red-800">
+            <p className="inline-flex items-center gap-2 rounded-full border border-gray-200 bg-white px-3.5 py-2 text-sm font-semibold text-hesabu">
               <LuGift aria-hidden="true" className="size-4" />
               Offre valable jusqu’au {christmasOfferLastDay}
             </p>
           ) : (
-            <span className="text-red-700 uppercase font-bold tracking-[4px]">
+            <span className="text-hesabu uppercase font-bold tracking-[4px]">
               HESABU SARLU
             </span>
           )}
@@ -206,16 +209,16 @@ function DevisSection() {
           </h1>
 
           <p
-            id={isChristmasQuote ? "devis-noel-description" : undefined}
-            className={`mx-auto text-gray-700 ${isChristmasQuote ? "max-w-lg text-base/7 sm:text-lg/8" : "max-w-4xl text-lg/8 md:text-xl/8"}`}
+            id={showServiceFirst ? "devis-description" : undefined}
+            className={`mx-auto text-gray-700 ${showServiceFirst ? "max-w-lg text-base/7 sm:text-lg/8" : "max-w-4xl text-lg/8 md:text-xl/8"}`}
           >
             {isChristmasQuote
               ? "Choisissez une solution et indiquez combien de véhicules vous souhaitez équiper."
-              : "Vous souhaitez équiper un ou plusieurs véhicules avec une solution GPS, améliorer la gestion de votre flotte ou mettre en place une solution télématique ? HESABU SARLU vous accompagne à Kinshasa et en République Démocratique du Congo avec une proposition adaptée à votre activité."}
+              : "Équipez vos véhicules d’un GPS, d’une caméra embarquée ou d’une solution de gestion de flotte. HESABU SARLU vous prépare une proposition adaptée à votre activité à Kinshasa et en RDC."}
           </p>
 
           {christmasOfferActive && !isChristmasQuote && (
-            <p className="mx-auto mt-6 max-w-2xl rounded-xl border border-red-100 bg-red-50 px-5 py-4 text-red-950">
+            <p className="mx-auto mt-6 max-w-2xl rounded-xl border border-gray-200 bg-gray-50 px-5 py-4 text-hesabu">
               <strong>Offre de Noël HESABU.</strong>{" "}
               Tous nos dispositifs sont en promotion jusqu’au {christmasOfferLastDay}.
             </p>
@@ -225,7 +228,7 @@ function DevisSection() {
 
         {/* AVANTAGES */}
 
-        <div hidden={isChristmasQuote} className="grid md:grid-cols-3 gap-6 mb-14">
+        <div hidden={showServiceFirst} className="grid md:grid-cols-3 gap-6 mb-14">
 
           <article
             className="
@@ -320,7 +323,7 @@ function DevisSection() {
 
         <div className="max-w-4xl mx-auto">
 
-          <div hidden={isChristmasQuote} className="text-center mb-8">
+          <div hidden={showServiceFirst} className="text-center mb-8">
 
             <h2
               id="devis-form-title"
@@ -341,8 +344,8 @@ function DevisSection() {
 
           <form
             onSubmit={envoyer}
-            aria-labelledby={isChristmasQuote ? "devis-title" : "devis-form-title"}
-            aria-describedby={isChristmasQuote ? "devis-noel-description" : "devis-form-description"}
+            aria-labelledby={showServiceFirst ? "devis-title" : "devis-form-title"}
+            aria-describedby={showServiceFirst ? "devis-description" : "devis-form-description"}
             aria-busy={loading}
             className="
               bg-white/95
@@ -357,11 +360,11 @@ function DevisSection() {
               gap-6
               md:grid-cols-2
               border
-              border-red-100
+              border-gray-200
             "
           >
 
-            {isChristmasQuote && serviceField}
+            {showServiceFirst && serviceField}
 
             {/* NOM */}
             <div>
@@ -390,8 +393,8 @@ function DevisSection() {
                   placeholder:text-gray-500
                   focus:outline-none
                   focus:ring-4
-                  focus:ring-red-300
-                  focus:border-red-700
+                  focus:ring-hesabu
+                  focus:border-hesabu
                 "
                 required
               />
@@ -424,8 +427,8 @@ function DevisSection() {
                   placeholder:text-gray-500
                   focus:outline-none
                   focus:ring-4
-                  focus:ring-red-300
-                  focus:border-red-700
+                  focus:ring-hesabu
+                  focus:border-hesabu
                 "
               />
             </div>
@@ -454,8 +457,8 @@ function DevisSection() {
                   text-gray-900
                   focus:outline-none
                   focus:ring-4
-                  focus:ring-red-300
-                  focus:border-red-700
+                  focus:ring-hesabu
+                  focus:border-hesabu
                 "
                 required
               >
@@ -528,8 +531,8 @@ function DevisSection() {
                   placeholder:text-gray-500
                   focus:outline-none
                   focus:ring-4
-                  focus:ring-red-300
-                  focus:border-red-700
+                  focus:ring-hesabu
+                  focus:border-hesabu
                 "
                 required
               />
@@ -563,8 +566,8 @@ function DevisSection() {
                   placeholder:text-gray-500
                   focus:outline-none
                   focus:ring-4
-                  focus:ring-red-300
-                  focus:border-red-700
+                  focus:ring-hesabu
+                  focus:border-hesabu
                 "
                 required
               />
@@ -594,8 +597,8 @@ function DevisSection() {
                   text-gray-900
                   focus:outline-none
                   focus:ring-4
-                  focus:ring-red-300
-                  focus:border-red-700
+                  focus:ring-hesabu
+                  focus:border-hesabu
                 "
                 required
               >
@@ -673,14 +676,14 @@ function DevisSection() {
                   placeholder:text-gray-500
                   focus:outline-none
                   focus:ring-4
-                  focus:ring-red-300
-                  focus:border-red-700
+                  focus:ring-hesabu
+                  focus:border-hesabu
                 "
                 required
               />
             </div>
 
-            {!isChristmasQuote && serviceField}
+            {!showServiceFirst && serviceField}
 
             {/* MESSAGE */}
             <div className="md:col-span-2">
@@ -709,8 +712,8 @@ function DevisSection() {
                   resize-y
                   focus:outline-none
                   focus:ring-4
-                  focus:ring-red-300
-                  focus:border-red-700
+                  focus:ring-hesabu
+                  focus:border-hesabu
                 "
               />
             </div>
@@ -764,8 +767,8 @@ function DevisSection() {
               type="submit"
               disabled={loading}
               className="
-                bg-red-700
-                hover:bg-red-800
+                bg-hesabu
+                hover:bg-gray-900
                 transition
                 text-white
                 px-8
@@ -776,7 +779,7 @@ function DevisSection() {
                 md:col-span-2
                 focus:outline-none
                 focus:ring-4
-                focus:ring-red-300
+                focus:ring-hesabu
                 disabled:opacity-50
                 disabled:cursor-not-allowed
               "

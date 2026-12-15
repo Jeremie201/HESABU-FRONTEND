@@ -16,33 +16,31 @@ function ArticleCard({ article }) {
   return (
     <article
       className="
+        responsive-card
         bg-white
         rounded-3xl
         overflow-hidden
+        border
+        border-gray-200
         shadow-lg
-        hover:shadow-2xl
-        hover:-translate-y-2
-        transition
-        duration-300
       "
     >
       {/* IMAGE */}
       <Link
         to={articleUrl}
         aria-label={`Lire l'article : ${article.title}`}
+        className="media-frame focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-hesabu"
       >
         <img
           src={article.image}
           alt={article.title}
           className="
             w-full
-            h-56
+            aspect-[3/2]
             object-cover
-            hover:scale-105
-            transition
-            duration-500
           "
           loading="lazy"
+          decoding="async"
         />
       </Link>
 
@@ -53,8 +51,8 @@ function ArticleCard({ article }) {
         <span
           className="
             inline-block
-            bg-red-100
-            text-red-600
+            bg-gray-50
+            text-hesabu
             text-sm
             font-semibold
             px-3
@@ -79,7 +77,7 @@ function ArticleCard({ article }) {
           <Link
             to={articleUrl}
             className="
-              hover:text-red-600
+              hover:text-hesabu
               transition
             "
           >
@@ -126,14 +124,14 @@ function ArticleCard({ article }) {
             inline-flex
             items-center
             justify-center
-            bg-red-600
+            bg-hesabu
             text-white
             px-6
             py-3
             rounded-xl
             font-semibold
-            hover:bg-red-700
-            hover:translate-x-1
+            hover:bg-gray-900
+            responsive-action
             transition
             duration-300
           "

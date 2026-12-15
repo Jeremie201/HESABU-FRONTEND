@@ -1,9 +1,11 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import axios from "axios";
 import toast from "react-hot-toast";
 import { FaWhatsapp } from "react-icons/fa";
 
 import mapBg from "../assets/map-bg.webp";
+import { cameraQuoteUrl } from "../data/equipment";
 
 function ContactSection() {
   const [loading, setLoading] = useState(false);
@@ -74,7 +76,7 @@ function ContactSection() {
 
           <div className="text-center mb-14">
 
-            <span className="text-red-700 uppercase font-bold tracking-[4px]">
+            <span className="text-hesabu uppercase font-bold tracking-[4px]">
               HESABU SARLU
             </span>
 
@@ -97,13 +99,18 @@ function ContactSection() {
             </h1>
 
             <p className="text-lg md:text-xl text-gray-700 max-w-4xl mx-auto leading-8">
-              Besoin d'une solution GPS, de géolocalisation,
-              de gestion de flotte, de télématique ou d'IoT ?
+              Besoin d’une solution GPS, de gestion de flotte, de télématique
+              ou de vidéosurveillance embarquée ?
               L'équipe HESABU SARLU vous accompagne à Kinshasa
               et en République Démocratique du Congo pour
               étudier votre besoin et vous proposer une solution adaptée.
             </p>
-
+            <Link
+              to={cameraQuoteUrl}
+              className="mt-4 inline-block font-semibold text-hesabu underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-hesabu"
+            >
+              Demander un devis pour une caméra embarquée
+            </Link>
           </div>
 
           <div className="grid md:grid-cols-3 gap-6 mb-12">
@@ -134,12 +141,12 @@ function ContactSection() {
               <a
                 href="tel:+243839573532"
                 className="
-                  text-red-700
+                  text-hesabu
                   font-semibold
                   hover:underline
                   focus:outline-none
                   focus:ring-2
-                  focus:ring-red-300
+                  focus:ring-hesabu
                   rounded
                 "
               >
@@ -173,13 +180,13 @@ function ContactSection() {
               <a
                 href="mailto:iot@hesaburdc.com"
                 className="
-                  text-red-700
+                  text-hesabu
                   font-semibold
                   hover:underline
                   break-all
                   focus:outline-none
                   focus:ring-2
-                  focus:ring-red-300
+                  focus:ring-hesabu
                   rounded
                 "
               >
@@ -347,8 +354,8 @@ function ContactSection() {
                     placeholder:text-gray-500
                     focus:outline-none
                     focus:ring-4
-                    focus:ring-red-300
-                    focus:border-red-700
+                    focus:ring-hesabu
+                    focus:border-hesabu
                   "
                   required
                 />
@@ -380,8 +387,8 @@ function ContactSection() {
                     placeholder:text-gray-500
                     focus:outline-none
                     focus:ring-4
-                    focus:ring-red-300
-                    focus:border-red-700
+                    focus:ring-hesabu
+                    focus:border-hesabu
                   "
                 />
               </div>
@@ -412,8 +419,8 @@ function ContactSection() {
                     placeholder:text-gray-500
                     focus:outline-none
                     focus:ring-4
-                    focus:ring-red-300
-                    focus:border-red-700
+                    focus:ring-hesabu
+                    focus:border-hesabu
                   "
                   required
                 />
@@ -446,8 +453,8 @@ function ContactSection() {
                     placeholder:text-gray-500
                     focus:outline-none
                     focus:ring-4
-                    focus:ring-red-300
-                    focus:border-red-700
+                    focus:ring-hesabu
+                    focus:border-hesabu
                   "
                   required
                 />
@@ -465,7 +472,7 @@ function ContactSection() {
                   id="sujet"
                   type="text"
                   name="sujet"
-                  placeholder="Ex. Installation GPS pour 10 véhicules"
+                  placeholder="Ex. Caméras embarquées pour une flotte"
                   value={form.sujet}
                   onChange={handleChange}
                   className="
@@ -478,8 +485,8 @@ function ContactSection() {
                     placeholder:text-gray-500
                     focus:outline-none
                     focus:ring-4
-                    focus:ring-red-300
-                    focus:border-red-700
+                    focus:ring-hesabu
+                    focus:border-hesabu
                   "
                   required
                 />
@@ -510,8 +517,8 @@ function ContactSection() {
                     placeholder:text-gray-500
                     focus:outline-none
                     focus:ring-4
-                    focus:ring-red-300
-                    focus:border-red-700
+                    focus:ring-hesabu
+                    focus:border-hesabu
                     resize-y
                   "
                   required
@@ -559,8 +566,8 @@ function ContactSection() {
                 type="submit"
                 disabled={loading}
                 className="
-                  bg-red-700
-                  hover:bg-red-800
+                  bg-hesabu
+                  hover:bg-gray-900
                   text-white
                   px-8
                   py-4
@@ -570,7 +577,7 @@ function ContactSection() {
                   transition
                   focus:outline-none
                   focus:ring-4
-                  focus:ring-red-300
+                  focus:ring-hesabu
                   disabled:opacity-50
                   disabled:cursor-not-allowed
                 "

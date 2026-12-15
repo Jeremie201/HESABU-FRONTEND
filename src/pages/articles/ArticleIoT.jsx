@@ -71,10 +71,7 @@ function ArticleIoT() {
 
         <section
           className="
-            bg-gradient-to-br
-            from-red-700
-            via-red-600
-            to-black
+            bg-hesabu
             text-white
             py-20
             md:py-24
@@ -83,7 +80,7 @@ function ArticleIoT() {
         >
           <div className="max-w-5xl mx-auto px-6 text-center">
 
-            <span className="uppercase tracking-[4px] text-red-200 font-semibold">
+            <span className="uppercase tracking-[4px] text-white font-semibold">
               Guide IoT & Télématique • HESABU
             </span>
 
@@ -105,7 +102,7 @@ function ArticleIoT() {
               des véhicules connectés
             </h1>
 
-            <p className="text-lg md:text-xl text-red-100 mt-8 leading-8 max-w-4xl mx-auto">
+            <p className="text-lg md:text-xl text-white mt-8 leading-8 max-w-4xl mx-auto">
               Découvrez comment l’Internet des Objets, le GPS et la
               télématique peuvent aider les entreprises à connecter
               leurs véhicules, centraliser leurs données et mieux
@@ -123,11 +120,14 @@ function ArticleIoT() {
 
           <div className="max-w-5xl mx-auto px-6">
 
-            <img
-              src={iot}
-              alt="IoT télématique et véhicules connectés pour la gestion de flotte à Kinshasa et en RDC"
-              className="rounded-3xl shadow-2xl w-full"
-            />
+            <div className="media-frame rounded-3xl shadow-2xl">
+              <img
+                src={iot}
+                alt="IoT télématique et véhicules connectés pour la gestion de flotte à Kinshasa et en RDC"
+                className="h-auto w-full"
+                decoding="async"
+              />
+            </div>
 
           </div>
 
@@ -226,9 +226,9 @@ function ArticleIoT() {
 
             <div className="grid md:grid-cols-3 gap-6 mb-12">
 
-              <article className="bg-red-50 rounded-2xl p-6">
+              <article className="bg-gray-50 rounded-2xl p-6">
 
-                <h3 className="text-xl font-bold text-red-700 mb-3">
+                <h3 className="text-xl font-bold text-hesabu mb-3">
                   GPS
                 </h3>
 
@@ -239,9 +239,9 @@ function ArticleIoT() {
 
               </article>
 
-              <article className="bg-red-50 rounded-2xl p-6">
+              <article className="bg-gray-50 rounded-2xl p-6">
 
-                <h3 className="text-xl font-bold text-red-700 mb-3">
+                <h3 className="text-xl font-bold text-hesabu mb-3">
                   Télématique
                 </h3>
 
@@ -252,9 +252,9 @@ function ArticleIoT() {
 
               </article>
 
-              <article className="bg-red-50 rounded-2xl p-6">
+              <article className="bg-gray-50 rounded-2xl p-6">
 
-                <h3 className="text-xl font-bold text-red-700 mb-3">
+                <h3 className="text-xl font-bold text-hesabu mb-3">
                   IoT
                 </h3>
 
@@ -466,42 +466,42 @@ function ArticleIoT() {
 
                 <Link
                   to="/solutions"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Découvrir nos solutions GPS, IoT et de gestion de flotte
                 </Link>
 
                 <Link
                   to="/services"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Découvrir les services HESABU à Kinshasa et en RDC
                 </Link>
 
                 <Link
                   to="/ressources/gps-professionnel"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Comprendre le GPS professionnel
                 </Link>
 
                 <Link
                   to="/ressources/gestion-flotte"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Lire notre guide sur la gestion de flotte
                 </Link>
 
                 <Link
                   to="/ressources/reduire-couts-gps-sonde-carburant"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Découvrir le GPS et le suivi du carburant
                 </Link>
 
                 <Link
                   to="/ressources/securite-anti-vol"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Découvrir le GPS pour la sécurité des véhicules
                 </Link>
@@ -514,13 +514,13 @@ function ArticleIoT() {
             {/* CTA */}
             {/* ================================= */}
 
-            <div className="bg-gradient-to-r from-red-600 to-red-700 rounded-3xl p-8 md:p-10 text-center text-white">
+            <div className="bg-hesabu rounded-3xl p-8 md:p-10 text-center text-white">
 
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
                 Passez à une flotte plus connectée
               </h2>
 
-              <p className="text-lg md:text-xl text-red-100 mb-8 leading-8">
+              <p className="text-lg md:text-xl text-white mb-8 leading-8">
                 HESABU vous accompagne dans le choix d’une solution GPS,
                 IoT et télématique adaptée à vos véhicules et à vos
                 opérations à Kinshasa et en RDC.
@@ -531,7 +531,7 @@ function ArticleIoT() {
                 className="
                   inline-block
                   bg-white
-                  text-red-700
+                  text-hesabu
                   px-8
                   py-4
                   rounded-xl

@@ -8,7 +8,7 @@ function Client() {
     <>
       <SEO
         title="Espace Client | HESABU SARLU"
-        description="Accédez à votre espace client HESABU SARLU pour consulter votre plateforme de suivi GPS et de gestion de flotte."
+        description="Accédez à votre plateforme HESABU pour le suivi GPS, les rapports de flotte et la vidéo embarquée des véhicules équipés."
         url="https://hesabudrc.com/client"
         noIndex
       />
@@ -41,7 +41,7 @@ function Client() {
 
             <span
               className="
-                text-red-700
+                text-hesabu
                 uppercase
                 font-bold
                 tracking-[4px]
@@ -71,13 +71,18 @@ function Client() {
                 text-gray-700
                 max-w-3xl
                 mx-auto
-                mb-10
+                mb-4
                 leading-8
               "
             >
               Accédez à votre plateforme HESABU pour suivre vos véhicules,
               consulter les informations de géolocalisation, visualiser vos
               rapports et gérer votre flotte.
+            </p>
+
+            <p className="mx-auto mb-8 max-w-3xl text-base/7 text-gray-700">
+              Si la vidéosurveillance embarquée est activée sur votre compte,
+              vous pouvez consulter la vidéo en direct des véhicules équipés.
             </p>
 
             <a
@@ -87,7 +92,7 @@ function Client() {
               aria-label="Ouvrir la plateforme GPS HESABU dans un nouvel onglet"
               className="
                 inline-block
-                bg-red-700
+                bg-hesabu
                 text-white
                 px-8
                 py-4
@@ -95,11 +100,11 @@ function Client() {
                 font-bold
                 text-lg
                 shadow-lg
-                hover:bg-red-800
+                hover:bg-gray-900
                 hover:scale-105
                 focus:outline-none
                 focus:ring-4
-                focus:ring-red-300
+                focus:ring-hesabu
                 transition
                 duration-300
               "

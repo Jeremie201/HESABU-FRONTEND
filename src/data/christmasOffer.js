@@ -8,13 +8,6 @@ export const christmasOfferLastDay = new Intl.DateTimeFormat("fr-FR", {
   timeZone: "Africa/Kinshasa",
 }).format(christmasOfferEnd.getTime() - 1);
 
-export const christmasServices = new Map([
-  ["gps", "Module GPS"],
-  ["carburant", "Gestion du carburant avec géolocalisation"],
-  ["coupure", "Relais de coupure à distance"],
-  ["camera", "Caméra embarquée à double objectif"],
-]);
-
 export function isChristmasOfferActive(now = new Date()) {
   return now >= christmasOfferStart && now < christmasOfferEnd;
 }

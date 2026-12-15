@@ -13,7 +13,7 @@ function Solutions() {
     <>
       <SEO
         title="Solutions de Gestion de Flotte à Kinshasa et en RDC | HESABU"
-        description="Découvrez les solutions HESABU à Kinshasa et en RDC pour la gestion de flotte, la géolocalisation GPS, la télématique embarquée, le suivi carburant, la sécurité des véhicules et les technologies IoT."
+        description="Gérez votre flotte en RDC avec HESABU. Géolocalisation GPS, suivi du carburant, télématique et vidéosurveillance embarquée."
         keywords="gestion de flotte Kinshasa, gestion de flotte RDC, solutions GPS Kinshasa, télématique embarquée, IoT véhicule RDC, suivi carburant flotte, sécurité flotte, géolocalisation GPS RDC, HESABU"
         image="https://hesabudrc.com/hesabusend.png"
         url="https://hesabudrc.com/solutions"
@@ -27,10 +27,7 @@ function Solutions() {
 
         <section
           className="
-            bg-gradient-to-br
-            from-red-700
-            via-red-600
-            to-black
+            bg-hesabu
             text-white
             py-16
             md:py-24
@@ -39,7 +36,7 @@ function Solutions() {
         >
           <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-8 text-center">
 
-            <span className="uppercase tracking-[5px] text-red-100 font-semibold">
+            <span className="uppercase tracking-[5px] text-white font-semibold">
               HESABU SOLUTIONS
             </span>
 
@@ -62,15 +59,15 @@ function Solutions() {
               à Kinshasa et en RDC
             </h1>
 
-            <p className="text-xl text-red-100 max-w-4xl mx-auto leading-8">
+            <p className="text-xl text-white max-w-4xl mx-auto leading-8">
               HESABU SARLU propose des solutions intelligentes de
               géolocalisation GPS, de gestion de flotte, de télématique
-              embarquée et d’IoT pour les entreprises, institutions,
+              et de vidéosurveillance embarquée pour les entreprises, institutions,
               transporteurs et particuliers à Kinshasa et partout en
               République Démocratique du Congo.
             </p>
 
-            <p className="text-lg text-red-100 max-w-4xl mx-auto leading-8 mt-5">
+            <p className="text-lg text-white max-w-4xl mx-auto leading-8 mt-5">
               Nos technologies permettent de suivre les véhicules en temps réel,
               contrôler les opérations, surveiller la consommation de carburant,
               renforcer la sécurité et améliorer les performances de votre flotte.
@@ -92,7 +89,7 @@ function Solutions() {
                   GPS
                 </p>
 
-                <p className="mt-2 text-red-100">
+                <p className="mt-2 text-white">
                   Suivi en temps réel
                 </p>
               </div>
@@ -105,7 +102,7 @@ function Solutions() {
                   ⛽
                 </p>
 
-                <p className="mt-2 text-red-100">
+                <p className="mt-2 text-white">
                   Suivi carburant
                 </p>
               </div>
@@ -118,7 +115,7 @@ function Solutions() {
                   🔒
                 </p>
 
-                <p className="mt-2 text-red-100">
+                <p className="mt-2 text-white">
                   Sécurité véhicule
                 </p>
               </div>
@@ -131,7 +128,7 @@ function Solutions() {
                   📊
                 </p>
 
-                <p className="mt-2 text-red-100">
+                <p className="mt-2 text-white">
                   Analyse de flotte
                 </p>
               </div>
@@ -161,7 +158,7 @@ function Solutions() {
 
           <div className="relative z-10 max-w-5xl mx-auto text-center px-6 md:px-8">
 
-            <span className="text-red-700 uppercase font-bold tracking-[4px]">
+            <span className="text-hesabu uppercase font-bold tracking-[4px]">
               Votre flotte, votre solution
             </span>
 
@@ -197,7 +194,7 @@ function Solutions() {
               to="/devis"
               className="
                 inline-block
-                bg-red-700
+                bg-hesabu
                 text-white
                 px-8
                 md:px-10
@@ -206,11 +203,11 @@ function Solutions() {
                 font-bold
                 text-lg
                 shadow-xl
-                hover:bg-red-800
+                hover:bg-gray-900
                 hover:scale-105
                 focus:outline-none
                 focus:ring-4
-                focus:ring-red-300
+                focus:ring-hesabu
                 transition
                 duration-300
               "

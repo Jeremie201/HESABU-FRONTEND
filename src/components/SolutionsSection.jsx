@@ -1,4 +1,5 @@
 import mapBg from "../assets/map-bg.webp";
+import CameraServiceCard from "./CameraServiceCard";
 
 function SolutionsSection() {
   return (
@@ -23,7 +24,7 @@ function SolutionsSection() {
 
         <div className="text-center mb-20">
 
-          <span className="text-red-700 uppercase tracking-[4px] font-bold">
+          <span className="text-hesabu uppercase tracking-[4px] font-bold">
             Nos Solutions
           </span>
 
@@ -67,6 +68,11 @@ function SolutionsSection() {
           "
         >
 
+          <CameraServiceCard className="lg:col-span-4">
+            Associez la vidéo de la route et de l’habitacle à la géolocalisation GPS
+            pour visualiser un trajet ou documenter un incident sur un véhicule équipé.
+          </CameraServiceCard>
+
           {/* PARTICULIERS */}
 
           <article
@@ -78,10 +84,7 @@ function SolutionsSection() {
               shadow-lg
               border
               border-gray-100
-              hover:shadow-2xl
-              hover:-translate-y-2
-              transition
-              duration-300
+              responsive-card
             "
           >
             <div
@@ -120,10 +123,7 @@ function SolutionsSection() {
               shadow-lg
               border
               border-gray-100
-              hover:shadow-2xl
-              hover:-translate-y-2
-              transition
-              duration-300
+              responsive-card
             "
           >
             <div
@@ -162,10 +162,7 @@ function SolutionsSection() {
               shadow-lg
               border
               border-gray-100
-              hover:shadow-2xl
-              hover:-translate-y-2
-              transition
-              duration-300
+              responsive-card
             "
           >
             <div
@@ -204,10 +201,7 @@ function SolutionsSection() {
               shadow-lg
               border
               border-gray-100
-              hover:shadow-2xl
-              hover:-translate-y-2
-              transition
-              duration-300
+              responsive-card
             "
           >
             <div
@@ -248,7 +242,7 @@ function SolutionsSection() {
 
           <div className="text-center mb-16">
 
-            <span className="text-red-700 uppercase tracking-[4px] font-bold">
+            <span className="text-hesabu uppercase tracking-[4px] font-bold">
               Technologie HESABU
             </span>
 
@@ -296,10 +290,7 @@ function SolutionsSection() {
                 shadow-lg
                 border
                 border-gray-100
-                hover:shadow-2xl
-                hover:-translate-y-2
-                transition
-                duration-300
+                responsive-card
               "
             >
               <div
@@ -331,10 +322,7 @@ function SolutionsSection() {
                 shadow-lg
                 border
                 border-gray-100
-                hover:shadow-2xl
-                hover:-translate-y-2
-                transition
-                duration-300
+                responsive-card
               "
             >
               <div
@@ -366,10 +354,7 @@ function SolutionsSection() {
                 shadow-lg
                 border
                 border-gray-100
-                hover:shadow-2xl
-                hover:-translate-y-2
-                transition
-                duration-300
+                responsive-card
               "
             >
               <div
@@ -401,10 +386,7 @@ function SolutionsSection() {
                 shadow-lg
                 border
                 border-gray-100
-                hover:shadow-2xl
-                hover:-translate-y-2
-                transition
-                duration-300
+                responsive-card
               "
             >
               <div
@@ -462,7 +444,7 @@ function SolutionsSection() {
         <div
           className="
             mt-24
-            bg-red-700
+            bg-hesabu
             text-white
             rounded-3xl
             p-12
@@ -483,7 +465,7 @@ function SolutionsSection() {
                 24/7
               </p>
 
-              <p className="mt-2 text-red-50">
+              <p className="mt-2 text-white">
                 Surveillance continue
               </p>
             </div>
@@ -500,7 +482,7 @@ function SolutionsSection() {
                 GPS
               </p>
 
-              <p className="mt-2 text-red-50">
+              <p className="mt-2 text-white">
                 Géolocalisation en temps réel
               </p>
             </div>
@@ -517,7 +499,7 @@ function SolutionsSection() {
                 IoT
               </p>
 
-              <p className="mt-2 text-red-50">
+              <p className="mt-2 text-white">
                 Technologies connectées
               </p>
             </div>
@@ -535,7 +517,7 @@ function SolutionsSection() {
                 📈
               </p>
 
-              <p className="mt-2 text-red-50">
+              <p className="mt-2 text-white">
                 Optimisation des performances
               </p>
             </div>

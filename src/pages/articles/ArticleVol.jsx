@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { cameraQuoteUrl } from "../../data/equipment";
 import { Helmet } from "react-helmet-async";
 
 import Navbar from "../../components/Navbar";
@@ -71,10 +72,7 @@ function ArticleVol() {
 
         <section
           className="
-            bg-gradient-to-br
-            from-red-700
-            via-red-600
-            to-black
+            bg-hesabu
             text-white
             py-20
             md:py-24
@@ -83,7 +81,7 @@ function ArticleVol() {
         >
           <div className="max-w-5xl mx-auto px-6 text-center">
 
-            <span className="uppercase tracking-[4px] text-red-200 font-semibold">
+            <span className="uppercase tracking-[4px] text-white font-semibold">
               Guide Sécurité Automobile • HESABU
             </span>
 
@@ -105,7 +103,7 @@ function ArticleVol() {
               sécuriser vos véhicules
             </h1>
 
-            <p className="text-lg md:text-xl text-red-100 mt-8 leading-8 max-w-4xl mx-auto">
+            <p className="text-lg md:text-xl text-white mt-8 leading-8 max-w-4xl mx-auto">
               Découvrez comment la géolocalisation GPS, les alertes
               et l’historique des déplacements peuvent contribuer
               à renforcer la surveillance des véhicules particuliers,
@@ -123,11 +121,14 @@ function ArticleVol() {
 
           <div className="max-w-5xl mx-auto px-6">
 
-            <img
-              src={securite}
-              alt="Solution GPS anti-vol pour sécuriser les véhicules à Kinshasa et en RDC"
-              className="rounded-3xl shadow-2xl w-full"
-            />
+            <div className="media-frame rounded-3xl shadow-2xl">
+              <img
+                src={securite}
+                alt="Solution GPS anti-vol pour sécuriser les véhicules à Kinshasa et en RDC"
+                className="h-auto w-full"
+                decoding="async"
+              />
+            </div>
 
           </div>
 
@@ -271,9 +272,9 @@ function ArticleVol() {
 
             <div className="grid md:grid-cols-2 gap-8 mb-12">
 
-              <article className="bg-red-50 rounded-2xl p-6">
+              <article className="bg-gray-50 rounded-2xl p-6">
 
-                <h3 className="text-2xl font-bold text-red-700 mb-3">
+                <h3 className="text-2xl font-bold text-hesabu mb-3">
                   Géolocalisation GPS
                 </h3>
 
@@ -284,9 +285,9 @@ function ArticleVol() {
 
               </article>
 
-              <article className="bg-red-50 rounded-2xl p-6">
+              <article className="bg-gray-50 rounded-2xl p-6">
 
-                <h3 className="text-2xl font-bold text-red-700 mb-3">
+                <h3 className="text-2xl font-bold text-hesabu mb-3">
                   Alertes configurables
                 </h3>
 
@@ -297,9 +298,9 @@ function ArticleVol() {
 
               </article>
 
-              <article className="bg-red-50 rounded-2xl p-6">
+              <article className="bg-gray-50 rounded-2xl p-6">
 
-                <h3 className="text-2xl font-bold text-red-700 mb-3">
+                <h3 className="text-2xl font-bold text-hesabu mb-3">
                   Historique des trajets
                 </h3>
 
@@ -310,9 +311,9 @@ function ArticleVol() {
 
               </article>
 
-              <article className="bg-red-50 rounded-2xl p-6">
+              <article className="bg-gray-50 rounded-2xl p-6">
 
-                <h3 className="text-2xl font-bold text-red-700 mb-3">
+                <h3 className="text-2xl font-bold text-hesabu mb-3">
                   Gestion centralisée
                 </h3>
 
@@ -328,6 +329,32 @@ function ArticleVol() {
             {/* ================================= */}
             {/* SECTION 7 */}
             {/* ================================= */}
+
+            <section
+              id="videosurveillance-embarquee"
+              tabIndex={-1}
+              aria-labelledby="camera-guide-title"
+              className="mb-12 scroll-mt-36 rounded-2xl border border-gray-200 bg-gray-50 p-5 sm:p-7"
+            >
+              <h3 id="camera-guide-title" className="text-2xl font-bold text-gray-950">
+                Vidéosurveillance embarquée
+              </h3>
+              <p className="mt-3 text-base/7 text-gray-700">
+                Une caméra embarquée à double objectif offre une vue de la route
+                et une vue de l’habitacle. Associée à la position GPS, la vidéo
+                aide à comprendre ce qui s’est passé lors d’un trajet.
+              </p>
+              <p className="mt-3 text-base/7 text-gray-700">
+                La consultation en direct dépend de la connexion du véhicule
+                et des fonctions activées sur votre compte.
+              </p>
+              <Link
+                to={cameraQuoteUrl}
+                className="mt-4 inline-block font-semibold text-hesabu underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-hesabu"
+              >
+                Demander un devis caméra
+              </Link>
+            </section>
 
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
               GPS anti-vol pour véhicules à Kinshasa
@@ -394,35 +421,35 @@ function ArticleVol() {
 
                 <Link
                   to="/services"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Découvrir nos services GPS et de sécurité automobile
                 </Link>
 
                 <Link
                   to="/solutions"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Découvrir nos solutions GPS pour véhicules et flottes
                 </Link>
 
                 <Link
                   to="/ressources/gps-professionnel"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Lire notre guide sur le GPS professionnel
                 </Link>
 
                 <Link
                   to="/ressources/gestion-flotte"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Lire notre guide sur la gestion de flotte
                 </Link>
 
                 <Link
                   to="/ressources/reduire-couts-gps-sonde-carburant"
-                  className="text-red-600 font-semibold hover:underline"
+                  className="text-hesabu font-semibold hover:underline"
                 >
                   → Découvrir le suivi GPS et le contrôle du carburant
                 </Link>
@@ -435,13 +462,13 @@ function ArticleVol() {
             {/* CTA */}
             {/* ================================= */}
 
-            <div className="bg-gradient-to-r from-red-600 to-red-700 rounded-3xl p-8 md:p-10 text-center text-white">
+            <div className="bg-hesabu rounded-3xl p-8 md:p-10 text-center text-white">
 
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
                 Besoin de mieux sécuriser vos véhicules ?
               </h2>
 
-              <p className="text-lg md:text-xl text-red-100 mb-8 leading-8">
+              <p className="text-lg md:text-xl text-white mb-8 leading-8">
                 HESABU vous accompagne dans le choix d’une solution GPS
                 adaptée à votre véhicule ou à votre flotte à Kinshasa
                 et en RDC.
@@ -452,7 +479,7 @@ function ArticleVol() {
                 className="
                   inline-block
                   bg-white
-                  text-red-700
+                  text-hesabu
                   px-8
                   py-4
                   rounded-xl

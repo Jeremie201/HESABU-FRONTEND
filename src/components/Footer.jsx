@@ -36,7 +36,7 @@ function Footer() {
 
           <nav aria-label="Navigation du pied de page">
 
-            <h3 className="text-xl font-bold mb-5 text-red-400">
+            <h3 className="text-xl font-bold mb-5 text-white">
               Navigation
             </h3>
 
@@ -50,7 +50,7 @@ function Footer() {
                     transition
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-red-300
+                    focus:ring-hesabu
                     rounded
                   "
                 >
@@ -66,7 +66,7 @@ function Footer() {
                     transition
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-red-300
+                    focus:ring-hesabu
                     rounded
                   "
                 >
@@ -82,7 +82,7 @@ function Footer() {
                     transition
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-red-300
+                    focus:ring-hesabu
                     rounded
                   "
                 >
@@ -98,7 +98,7 @@ function Footer() {
                     transition
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-red-300
+                    focus:ring-hesabu
                     rounded
                   "
                 >
@@ -114,7 +114,7 @@ function Footer() {
                     transition
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-red-300
+                    focus:ring-hesabu
                     rounded
                   "
                 >
@@ -130,7 +130,7 @@ function Footer() {
                     transition
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-red-300
+                    focus:ring-hesabu
                     rounded
                   "
                 >
@@ -146,7 +146,7 @@ function Footer() {
                     transition
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-red-300
+                    focus:ring-hesabu
                     rounded
                   "
                 >
@@ -162,7 +162,7 @@ function Footer() {
 
           <div>
 
-            <h3 className="text-xl font-bold mb-5 text-red-400">
+            <h3 className="text-xl font-bold mb-5 text-white">
               Nos services
             </h3>
 
@@ -178,6 +178,10 @@ function Footer() {
 
               <li>
                 Sécurité antivol
+              </li>
+
+              <li>
+                Vidéosurveillance embarquée
               </li>
 
               <li>
@@ -200,21 +204,21 @@ function Footer() {
 
           <div>
 
-            <h3 className="text-xl font-bold mb-5 text-red-400">
+            <h3 className="text-xl font-bold mb-5 text-white">
               Contact
             </h3>
 
             <address className="not-italic space-y-3 text-gray-300">
 
               <p className="flex items-start gap-2.5">
-                <LuMapPin aria-hidden="true" className="mt-1 size-4 shrink-0 text-red-400" />
+                <LuMapPin aria-hidden="true" className="mt-1 size-4 shrink-0 text-hesabu" />
                 Boulevard du 30 Juin,
                 Anciennes Galeries Présidentielles,
                 06B1-29, Kinshasa Gombe
               </p>
 
               <p className="flex items-center gap-2.5">
-                <LuPhone aria-hidden="true" className="size-4 shrink-0 text-red-400" />
+                <LuPhone aria-hidden="true" className="size-4 shrink-0 text-hesabu" />
 
                 <a
                   href="tel:+243839573532"
@@ -223,7 +227,7 @@ function Footer() {
                     hover:underline
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-red-300
+                    focus:ring-hesabu
                     rounded
                   "
                 >
@@ -232,7 +236,7 @@ function Footer() {
               </p>
 
               <p className="flex items-center gap-2.5">
-                <LuMail aria-hidden="true" className="size-4 shrink-0 text-red-400" />
+                <LuMail aria-hidden="true" className="size-4 shrink-0 text-hesabu" />
 
                 <a
                   href="mailto:iot@hesaburdc.com"
@@ -241,7 +245,7 @@ function Footer() {
                     hover:underline
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-red-300
+                    focus:ring-hesabu
                     rounded
                     break-all
                   "
@@ -251,7 +255,7 @@ function Footer() {
               </p>
 
               <p className="flex items-center gap-2.5">
-                <LuGlobe aria-hidden="true" className="size-4 shrink-0 text-red-400" />
+                <LuGlobe aria-hidden="true" className="size-4 shrink-0 text-hesabu" />
 
                 <a
                   href="https://hesabudrc.com/"
@@ -260,7 +264,7 @@ function Footer() {
                     hover:underline
                     focus:outline-none
                     focus:ring-2
-                    focus:ring-red-300
+                    focus:ring-hesabu
                     rounded
                   "
                 >

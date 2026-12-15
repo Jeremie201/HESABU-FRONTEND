@@ -129,7 +129,7 @@ export default function SEO({
 
       <meta
         name="theme-color"
-        content="#be1727"
+        content="#E30613"
       />
 
       {/* ================================ */}

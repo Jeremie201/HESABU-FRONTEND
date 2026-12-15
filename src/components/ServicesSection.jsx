@@ -1,4 +1,5 @@
 import mapBg from "../assets/map-bg.webp";
+import CameraServiceCard from "./CameraServiceCard";
 
 function ServicesSection() {
   return (
@@ -28,7 +29,7 @@ function ServicesSection() {
         {/* TITRE */}
         <div className="text-center mb-16">
 
-          <span className="text-red-700 font-bold uppercase tracking-[4px]">
+          <span className="text-hesabu font-bold uppercase tracking-[4px]">
             Nos expertises
           </span>
 
@@ -61,7 +62,8 @@ function ServicesSection() {
             transporteurs et particuliers à Kinshasa et partout en
             République Démocratique du Congo avec des solutions de
             géolocalisation GPS, de gestion de flotte, de sécurité automobile,
-            de suivi carburant et de télématique connectée.
+            de suivi du carburant, de vidéosurveillance embarquée et de
+            télématique connectée.
           </p>
 
         </div>
@@ -77,6 +79,12 @@ function ServicesSection() {
           "
         >
 
+          <CameraServiceCard className="lg:col-span-3">
+            Une caméra embarquée à double objectif filme la route et l’habitacle.
+            Consultez les images en direct sur les véhicules équipés, lorsque
+            la connexion le permet.
+          </CameraServiceCard>
+
           {/* GÉOLOCALISATION GPS */}
           <article
             className="
@@ -87,10 +95,7 @@ function ServicesSection() {
               shadow-lg
               border
               border-gray-100
-              hover:shadow-2xl
-              hover:-translate-y-2
-              transition
-              duration-300
+              responsive-card
             "
           >
             <div
@@ -121,10 +126,7 @@ function ServicesSection() {
               shadow-lg
               border
               border-gray-100
-              hover:shadow-2xl
-              hover:-translate-y-2
-              transition
-              duration-300
+              responsive-card
             "
           >
             <div
@@ -155,10 +157,7 @@ function ServicesSection() {
               shadow-lg
               border
               border-gray-100
-              hover:shadow-2xl
-              hover:-translate-y-2
-              transition
-              duration-300
+              responsive-card
             "
           >
             <div
@@ -189,10 +188,7 @@ function ServicesSection() {
               shadow-lg
               border
               border-gray-100
-              hover:shadow-2xl
-              hover:-translate-y-2
-              transition
-              duration-300
+              responsive-card
             "
           >
             <div
@@ -223,10 +219,7 @@ function ServicesSection() {
               shadow-lg
               border
               border-gray-100
-              hover:shadow-2xl
-              hover:-translate-y-2
-              transition
-              duration-300
+              responsive-card
             "
           >
             <div
@@ -257,10 +250,7 @@ function ServicesSection() {
               shadow-lg
               border
               border-gray-100
-              hover:shadow-2xl
-              hover:-translate-y-2
-              transition
-              duration-300
+              responsive-card
             "
           >
             <div

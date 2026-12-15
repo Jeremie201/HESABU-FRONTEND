@@ -12,10 +12,7 @@ function FeaturedArticle({ article }) {
           lg:grid-cols-2
           gap-12
           items-center
-          bg-gradient-to-br
-          from-red-600
-          via-red-700
-          to-black
+          bg-hesabu
           rounded-3xl
           overflow-hidden
           shadow-2xl
@@ -24,7 +21,7 @@ function FeaturedArticle({ article }) {
 
           {/* Image */}
 
-          <div>
+          <div className="media-frame aspect-[3/2] min-w-0 lg:aspect-auto lg:self-stretch">
 
             <img
               src={article.image}
@@ -33,20 +30,22 @@ function FeaturedArticle({ article }) {
               w-full
               h-full
               object-cover
-              min-h-[420px]
               "
+              loading="lazy"
+              decoding="async"
             />
 
           </div>
 
           {/* Texte */}
 
-          <div className="p-10 text-white">
+          <div className="min-w-0 p-5 text-white sm:p-8 lg:p-10 lg:pl-0">
 
             <span
               className="
               inline-block
-              bg-white/20
+              border
+              border-white
               px-4
               py-2
               rounded-full
@@ -60,7 +59,8 @@ function FeaturedArticle({ article }) {
 
             <h2
               className="
-              text-4xl
+              text-2xl
+              sm:text-4xl
               lg:text-5xl
               font-bold
               leading-tight
@@ -72,7 +72,7 @@ function FeaturedArticle({ article }) {
 
             <p
               className="
-              text-red-100
+              text-white
               text-lg
               leading-8
               mb-8
@@ -87,7 +87,7 @@ function FeaturedArticle({ article }) {
               flex-wrap
               items-center
               gap-4
-              text-red-200
+              text-white
               text-sm
               mb-8
               "
@@ -111,17 +111,20 @@ function FeaturedArticle({ article }) {
               to={article.slug}
               className="
               inline-block
+              responsive-action
               bg-white
-              text-red-700
+              text-hesabu
               px-8
               py-4
               rounded-xl
               font-bold
               shadow-lg
               hover:bg-gray-100
-              hover:scale-105
               transition
               duration-300
+              focus-visible:outline-2
+              focus-visible:outline-offset-4
+              focus-visible:outline-white
               "
             >
               Lire l'article →
