@@ -50,7 +50,7 @@ function Ressources() {
         >
           <div className="max-w-7xl mx-auto px-6 md:px-8 text-center">
 
-            <span className="uppercase tracking-[5px] text-white font-semibold">
+            <span className="section-kicker uppercase text-white">
               HESABU RESSOURCES
             </span>
 
@@ -73,12 +73,12 @@ function Ressources() {
               à Kinshasa et en RDC
             </h1>
 
-            <p className="text-xl text-white max-w-4xl mx-auto leading-8">
+            <p className="section-description mx-auto max-w-[64ch] text-white">
               Comparez le suivi GPS, la surveillance du carburant et la vidéo
               embarquée pour choisir les fonctions utiles à vos véhicules.
             </p>
 
-            <p className="text-lg text-white max-w-4xl mx-auto leading-8 mt-5">
+            <p className="section-description mx-auto mt-5 max-w-[64ch] text-white">
               Retrouvez des conseils concrets pour mieux suivre vos trajets
               et organiser votre flotte à Kinshasa et en RDC.
             </p>

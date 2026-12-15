@@ -67,7 +67,7 @@ function ContactSection() {
 
           <div className="mb-14 text-center text-white">
 
-            <span className="uppercase font-bold tracking-[4px]">
+            <span className="section-kicker uppercase">
               HESABU SARLU
             </span>
 
@@ -88,7 +88,7 @@ function ContactSection() {
               à Kinshasa
             </h1>
 
-            <p className="mx-auto max-w-3xl text-lg/8 md:text-xl/8">
+            <p className="section-description mx-auto max-w-[64ch]">
               Un véhicule à protéger ou une flotte à équiper ? Parlez-nous de votre projet.
               Notre équipe à Kinshasa vous aide à choisir la solution GPS ou vidéo adaptée.
             </p>

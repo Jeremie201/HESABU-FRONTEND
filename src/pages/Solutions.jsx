@@ -33,7 +33,7 @@ function Solutions() {
         >
           <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-8 text-center">
 
-            <span className="uppercase tracking-[5px] text-white font-semibold">
+            <span className="section-kicker uppercase text-white">
               HESABU SOLUTIONS
             </span>
 
@@ -56,12 +56,12 @@ function Solutions() {
               à Kinshasa et en RDC
             </h1>
 
-            <p className="text-xl text-white max-w-4xl mx-auto leading-8">
+            <p className="section-description mx-auto max-w-[64ch] text-white">
               Centralisez la position de vos véhicules, les données de carburant
               et la vidéo embarquée pour décider plus vite au quotidien.
             </p>
 
-            <p className="text-lg text-white max-w-4xl mx-auto leading-8 mt-5">
+            <p className="section-description mx-auto mt-5 max-w-[64ch] text-white">
               Choisissez les fonctions utiles à votre activité, du suivi d’un seul
               véhicule à la gestion d’une flotte de transport.
             </p>

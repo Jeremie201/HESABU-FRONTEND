@@ -41,7 +41,7 @@ function Services() {
               text-center
             "
           >
-            <span className="uppercase tracking-[5px] text-white font-semibold">
+            <span className="section-kicker uppercase text-white">
               HESABU SERVICES
             </span>
 
@@ -64,29 +64,12 @@ function Services() {
               à Kinshasa et en RDC
             </h1>
 
-            <p
-              className="
-                text-xl
-                text-white
-                max-w-4xl
-                mx-auto
-                leading-8
-              "
-            >
+            <p className="section-description mx-auto max-w-[64ch] text-white">
               Retrouvez vos véhicules en temps réel, recevez vos alertes et
               gardez le contrôle de vos déplacements depuis une même plateforme.
             </p>
 
-            <p
-              className="
-                text-lg
-                text-white
-                max-w-4xl
-                mx-auto
-                leading-8
-                mt-5
-              "
-            >
+            <p className="section-description mx-auto mt-5 max-w-[64ch] text-white">
               Notre équipe à Kinshasa vous conseille et installe les équipements
               adaptés à vos besoins, du boîtier GPS à la caméra embarquée.
             </p>
