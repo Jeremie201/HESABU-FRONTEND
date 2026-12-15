@@ -213,7 +213,7 @@ function ContactSection() {
               <address className="not-italic text-gray-700 leading-7">
                 Boulevard du 30 Juin
                 <br />
-                Anciennes Galeries Présidentielles, 11A3
+                Anciennes Galeries Présidentielles, 06B1-29
                 <br />
                 Kinshasa-Gombe
                 <br />

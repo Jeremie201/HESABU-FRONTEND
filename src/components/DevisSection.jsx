@@ -1,11 +1,17 @@
 import { useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import axios from "axios";
 import toast from "react-hot-toast";
 
 import mapBg from "../assets/map-bg.webp";
+import { christmasOfferId, isChristmasOfferActive } from "../data/christmasOffer";
 
 function DevisSection() {
   const [loading, setLoading] = useState(false);
+  const [searchParams] = useSearchParams();
+  const christmasOfferActive = isChristmasOfferActive();
+  const isChristmasQuote =
+    christmasOfferActive && searchParams.get("offre") === christmasOfferId;
 
   const [form, setForm] = useState({
     nom: "",
@@ -32,9 +38,18 @@ function DevisSection() {
     try {
       setLoading(true);
 
+      const request = isChristmasQuote && isChristmasOfferActive()
+        ? {
+            ...form,
+            message: ["Demande liée à l’offre de Noël HESABU.", form.message]
+              .filter(Boolean)
+              .join("\n\n"),
+          }
+        : form;
+
       await axios.post(
         "https://hesabu-o7rs.onrender.com/api/devis",
-        form
+        request
       );
 
       toast.success("Demande de devis envoyée avec succès");
@@ -112,6 +127,13 @@ function DevisSection() {
             accompagne à Kinshasa et en République Démocratique du Congo
             avec une proposition adaptée à votre activité.
           </p>
+
+          {christmasOfferActive && (
+            <p className="mx-auto mt-6 max-w-2xl rounded-2xl border border-amber-200 bg-[#fff6e5] px-5 py-4 text-[#4b1621]">
+              <strong>{isChristmasQuote ? "Devis pour l’offre de Noël HESABU." : "Offre de Noël HESABU."}</strong>{" "}
+              Tous nos dispositifs sont en promotion. Recevez votre tarif en indiquant l’équipement souhaité.
+            </p>
+          )}
 
         </div>
 
@@ -616,7 +638,19 @@ function DevisSection() {
                 </option>
 
                 <option value="Sonde de carburant">
-                  Sonde de carburant
+                  Dispositif de détection de niveau de carburant
+                </option>
+
+                <option value="Gestion du carburant avec géolocalisation">
+                  Gestion du carburant avec géolocalisation
+                </option>
+
+                <option value="Relais de coupure à distance">
+                  Relais de coupure à distance
+                </option>
+
+                <option value="Caméra embarquée à double objectif">
+                  Caméra embarquée à double objectif
                 </option>
 
                 <option value="Toutes les solutions">

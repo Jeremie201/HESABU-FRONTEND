@@ -1,10 +1,13 @@
 import { useState } from "react";
-import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink, useLocation } from "react-router-dom";
 import logo from "../assets/hero.webp";
+import { christmasQuoteUrl, isChristmasOfferActive } from "../data/christmasOffer";
 
 function Navbar() {
 
   const [menuOpen, setMenuOpen] = useState(false);
+  const { pathname } = useLocation();
+  const showChristmasLink = pathname !== "/" && pathname !== "/devis" && isChristmasOfferActive();
 
   const linkClass = ({ isActive }) =>
     isActive
@@ -56,6 +59,15 @@ function Navbar() {
       className="relative bg-white shadow-md sticky top-0 z-50"
       aria-label="Navigation principale"
     >
+      {showChristmasLink && (
+        <Link
+          to={christmasQuoteUrl}
+          onClick={() => setMenuOpen(false)}
+          className="block bg-[#48111d] px-4 py-2 text-center text-sm font-semibold text-[#fff2d5] hover:bg-[#65192a] focus-visible:outline-2 focus-visible:outline-offset-[-3px] focus-visible:outline-amber-300"
+        >
+          Noël chez HESABU · Tous nos dispositifs en promotion <span aria-hidden="true">→</span>
+        </Link>
+      )}
 
       <div className="
         max-w-7xl

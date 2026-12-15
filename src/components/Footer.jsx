@@ -241,7 +241,7 @@ function Footer() {
                 <span aria-hidden="true">📍 </span>
                 Boulevard du 30 Juin,
                 Anciennes Galeries Présidentielles,
-                11A3, Kinshasa Gombe
+                06B1-29, Kinshasa Gombe
               </p>
 
               <p>
