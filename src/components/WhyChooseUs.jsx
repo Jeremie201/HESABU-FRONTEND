@@ -26,7 +26,7 @@ const benefits = [
 export default function WhyChooseUs() {
   return (
     <section
-      className="border-t border-gray-200 bg-gray-50"
+      className="border-t border-gray-200 bg-hesabu-map"
       aria-labelledby="why-hesabu-title"
     >
       <div className="mx-auto max-w-7xl px-6 py-14 sm:py-16 md:px-8">

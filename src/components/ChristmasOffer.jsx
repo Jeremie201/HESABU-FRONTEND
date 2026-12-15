@@ -94,7 +94,7 @@ export default function ChristmasOffer() {
         id="equipements-noel"
         aria-labelledby="christmas-equipment-title"
         tabIndex={-1}
-        className="scroll-mt-32 border-b border-gray-200 bg-gray-50"
+        className="scroll-mt-32 border-b border-gray-200 bg-hesabu-map"
       >
         <div className="mx-auto max-w-7xl px-6 py-11 sm:py-14 md:px-8">
           <h2

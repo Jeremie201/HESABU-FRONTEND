@@ -160,14 +160,11 @@ function DevisSection() {
 
   return (
     <section
-      className={`overflow-hidden bg-hesabu-gradient ${showServiceFirst ? "py-9 md:py-14" : "py-16 md:py-24"}`}
+      className={`overflow-hidden bg-hesabu-map [--hesabu-map-size:cover] ${showServiceFirst ? "pb-9 md:pb-14" : "pb-16 md:pb-24"}`}
       aria-labelledby="devis-title"
     >
-      <div className="mx-auto max-w-6xl px-6 md:px-8">
-
-        {/* TITRE PRINCIPAL */}
-
-        <div className={`text-center text-white ${showServiceFirst ? "mb-8" : "mb-14"}`}>
+      <div className={`bg-hesabu-gradient text-white ${showServiceFirst ? "pt-9 pb-4 md:pt-14" : "pt-16 pb-8 md:pt-24"}`}>
+        <div className="mx-auto max-w-6xl px-6 text-center md:px-8">
 
           {isChristmasQuote ? (
             <p className="inline-flex items-center gap-2 rounded-full border border-gray-200 bg-white px-3.5 py-2 text-sm font-semibold text-hesabu">
@@ -214,7 +211,9 @@ function DevisSection() {
           )}
 
         </div>
+      </div>
 
+      <div className={`mx-auto max-w-6xl px-6 md:px-8 ${showServiceFirst ? "pt-4" : "pt-6"}`}>
         {/* AVANTAGES */}
 
         <div hidden={showServiceFirst} className="grid md:grid-cols-3 gap-6 mb-14">
@@ -309,7 +308,7 @@ function DevisSection() {
 
         <div className="max-w-4xl mx-auto">
 
-          <div hidden={showServiceFirst} className="mb-8 text-center text-white">
+          <div hidden={showServiceFirst} className="mb-8 text-center text-gray-900">
 
             <h2
               id="devis-form-title"
@@ -780,7 +779,7 @@ function DevisSection() {
         {/* TEXTE LOCAL / SEO */}
 
         <div
-          className="mx-auto mt-20 max-w-5xl text-center text-white"
+          className="mx-auto mt-20 max-w-5xl text-center text-gray-900"
           aria-labelledby="devis-local-title"
         >
 

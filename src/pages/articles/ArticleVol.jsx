@@ -64,7 +64,7 @@ function ArticleVol() {
 
       <Navbar />
 
-      <main>
+      <main className="bg-hesabu-map">
 
         {/* ================================= */}
         {/* HERO */}
@@ -117,7 +117,7 @@ function ArticleVol() {
         {/* IMAGE */}
         {/* ================================= */}
 
-        <section className="py-16 bg-white">
+        <section className="py-16">
 
           <div className="max-w-5xl mx-auto px-6">
 
@@ -138,7 +138,7 @@ function ArticleVol() {
         {/* ARTICLE */}
         {/* ================================= */}
 
-        <article className="py-10 bg-white">
+        <article className="py-10">
 
           <div className="max-w-4xl mx-auto px-6">
 

@@ -60,12 +60,11 @@ function ContactSection() {
   return (
     <>
       <section
-        className="overflow-hidden bg-hesabu-gradient py-16 md:py-24"
+        className="overflow-hidden bg-hesabu-map pb-16 [--hesabu-map-size:cover] md:pb-24"
         aria-labelledby="contact-title"
       >
-        <div className="mx-auto max-w-6xl px-6 md:px-8">
-
-          <div className="mb-14 text-center text-white">
+        <div className="bg-hesabu-gradient pt-16 pb-8 text-white md:pt-24">
+          <div className="mx-auto max-w-6xl px-6 text-center md:px-8">
 
             <span className="section-kicker uppercase">
               HESABU SARLU
@@ -99,7 +98,9 @@ function ContactSection() {
               Demander un devis pour une caméra embarquée
             </Link>
           </div>
+        </div>
 
+        <div className="mx-auto max-w-6xl px-6 pt-6 md:px-8">
           <div className="grid md:grid-cols-3 gap-6 mb-12">
 
             <article
@@ -274,7 +275,7 @@ function ContactSection() {
             aria-labelledby="contact-form-title"
           >
 
-            <div className="mb-8 text-center text-white">
+            <div className="mb-8 text-center text-gray-900">
 
               <h2
                 id="contact-form-title"
@@ -574,7 +575,7 @@ function ContactSection() {
           </div>
 
           <div
-            className="mx-auto mt-20 max-w-4xl text-center text-white"
+            className="mx-auto mt-20 max-w-4xl text-center text-gray-900"
             aria-labelledby="contact-local-title"
           >
 

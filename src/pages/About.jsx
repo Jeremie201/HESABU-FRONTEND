@@ -167,7 +167,7 @@ function About() {
 
         {/* Expertise */}
         <section
-          className="py-24 bg-white"
+          className="py-24 bg-hesabu-map"
           aria-labelledby="expertise-title"
         >
           <div className="max-w-7xl mx-auto px-6 md:px-8">
@@ -355,7 +355,7 @@ function About() {
         </section>
 
         <section
-          className="py-24 bg-gray-50"
+          className="py-24 bg-hesabu-map"
           aria-labelledby="local-title"
         >
           <div className="max-w-5xl mx-auto px-6 md:px-8 text-center">
